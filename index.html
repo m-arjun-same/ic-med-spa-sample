@@ -150,6 +150,84 @@ footer .giant h2{position:absolute;left:0;right:0;bottom:-.12em;color:#fff;font-
  footer .stmt{font-size:28px}
  footer .giant{height:52vw}
 }
+/* ===== Lumen Artspace UI (section 3 -> end), own code ===== */
+@font-face{font-family:SerifL;src:url(fonts/cormorant-garamond-300-normal.woff2) format('woff2');font-weight:300}
+@font-face{font-family:SerifL;src:url(fonts/cormorant-garamond-300-italic.woff2) format('woff2');font-weight:300;font-style:italic}
+@font-face{font-family:ScriptL;src:url(fonts/pinyon-script-400-normal.woff2) format('woff2')}
+.lumen{background:#020202;color:#fff;font-family:Inter,sans-serif;overflow:clip}
+.lumen .script{font-family:ScriptL,cursive;font-size:clamp(34px,4vw,58px);line-height:1}
+.lumen h2.serif{font-family:SerifL,serif;font-weight:300;line-height:.95}
+.lumen h2.serif em{font-style:italic}
+.lumen .circle-btn{display:inline-flex;align-items:center;gap:16px;color:#fff;font-size:15px}
+.lumen .circle-btn i{width:58px;height:58px;border:1px solid rgba(255,255,255,.25);border-radius:50%;display:grid;place-items:center;font-style:normal;transition:.45s cubic-bezier(.625,.05,0,1)}
+.lumen .circle-btn:hover i{background:#c9b46d;color:#020202;transform:rotate(45deg)}
+.l-journey{position:relative;padding:16vh 48px;min-height:100vh}
+.l-journey h2{font-size:clamp(48px,6.1vw,88px);margin-left:16%}
+.l-journey p{font-weight:300;font-size:17px;line-height:1.55;max-width:430px;margin:56px 0 44px 34%}
+.l-journey .cb{margin-left:34%}
+.l-journey .side{position:absolute;object-fit:cover}
+.l-journey .side.a{right:48px;top:24%;width:21vw;aspect-ratio:1}
+.l-journey .side.b{left:48px;bottom:6%;width:10vw;aspect-ratio:.55}
+.l-impress{position:relative;height:230vh}
+.l-impress .pin{position:sticky;top:0;height:100vh;display:grid;place-items:center;overflow:hidden}
+.l-impress .grid{position:absolute;inset:4vh 48px;display:grid;grid-template-columns:repeat(4,1fr);grid-template-rows:repeat(3,1fr);gap:14px}
+.l-impress .grid img{width:100%;height:100%;object-fit:cover;will-change:transform,opacity}
+.l-impress .ttl{position:relative;z-index:2;text-align:center;pointer-events:none}
+.l-impress h2{font-size:clamp(56px,12vw,173px)}
+.l-impress .mark{margin-top:26px;letter-spacing:.5em;font-size:13px}
+.l-timeless{position:relative;padding:22vh 48px 16vh;text-align:center}
+.l-timeless .bgimg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.32;filter:grayscale(.6) brightness(.7)}
+.l-timeless h2{position:relative;font-size:clamp(52px,10.5vw,152px);text-transform:uppercase;letter-spacing:.01em}
+.l-timeless p{position:relative;font-family:SerifL,serif;font-size:clamp(22px,2.2vw,32px);max-width:760px;margin:36px auto 0;line-height:1.3}
+.l-coll{padding:12vh 0 0;text-align:center;background:linear-gradient(#020202 0 18%,#14181d 18% 82%,#8f8578 82% 100%)}
+.l-coll .lbl{font-size:15px;margin-bottom:8px}
+.l-coll h2{font-size:clamp(36px,3.4vw,48px);margin-top:9vh}
+.l-coll .frame{width:min(430px,78vw);aspect-ratio:1;object-fit:cover;margin:6vh auto 0;border:10px solid #23272c;box-shadow:0 40px 80px rgba(0,0,0,.55);transition:opacity .5s}
+.l-coll .row{display:flex;justify-content:space-between;align-items:center;padding:34px 48px 54px}
+.l-coll .arrows{display:flex;gap:14px}
+.l-coll .arrows button{width:46px;height:46px;border-radius:50%;border:1px solid rgba(255,255,255,.4);background:none;color:#fff;cursor:pointer;font-size:17px;transition:.4s}
+.l-coll .arrows button:hover{background:#c9b46d;color:#020202}
+.l-coll .price{font-family:SerifL,serif;font-size:26px;color:#c9b46d;margin-top:14px}
+.l-ghost{position:relative;padding:18vh 48px 0;text-align:center;overflow:hidden}
+.l-ghost .big{font-family:SerifL,serif;font-size:clamp(80px,13vw,190px);line-height:.92;color:#1e1e1e;text-transform:uppercase}
+.l-ghost .mark{letter-spacing:.5em;font-size:13px;margin:10px 0}
+.l-ghost .since{font-weight:300;font-size:15px;color:#ccc}
+.l-ghost .year{font-family:SerifL,serif;font-size:clamp(200px,42vw,620px);line-height:.8;color:#1e1e1e;transform-origin:50% 0;white-space:nowrap}
+.l-mission{position:relative;padding:24vh 48px;text-align:center}
+.l-mission .bgimg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.5}
+.l-mission p{position:relative;font-family:SerifL,serif;font-size:clamp(26px,2.4vw,34px);line-height:1.35;max-width:900px;margin:0 auto}
+.l-reflect{padding:14vh 0 10vh;overflow:hidden}
+.l-reflect h2{font-size:clamp(54px,13vw,188px);text-align:center;white-space:nowrap}
+.l-reflect .mq{display:flex;gap:70px;width:max-content;margin-top:9vh;animation:lmarq 46s linear infinite}
+.l-reflect .mq:hover{animation-play-state:paused}
+@keyframes lmarq{to{transform:translateX(-50%)}}
+.l-reflect .item{width:300px;flex:none}
+.l-reflect .item:nth-child(even){margin-top:70px}
+.l-reflect .item img{width:100%;aspect-ratio:1;object-fit:cover}
+.l-reflect .item h3{font-family:SerifL,serif;font-weight:300;font-size:30px;margin:18px 0 6px}
+.l-reflect .item p{font-weight:300;font-size:14px;color:#ccc;line-height:1.6}
+.l-cta{padding:6vh 48px 12vh}
+.l-cta a{display:grid;place-items:center;height:180px;border:1px solid rgba(255,255,255,.25);border-radius:999px;font-size:clamp(30px,3.4vw,48px);font-weight:300;color:#efeeec;transition:.55s cubic-bezier(.625,.05,0,1)}
+.l-cta a:hover{background:#c9b46d;color:#020202;border-color:#c9b46d}
+.l-footer{padding:6vh 48px 34px}
+.l-footer .cols{display:flex;justify-content:space-between;align-items:flex-end;gap:40px}
+.l-footer .links{display:flex;flex-direction:column;gap:44px;font-size:16px}
+.l-footer .links a{color:#fff}
+.l-footer .links span{color:#ccc;font-weight:300;font-size:14px;line-height:1.7}
+.l-footer .giant{font-family:SerifL,serif;font-size:clamp(64px,12.5vw,182px);line-height:.92;text-transform:uppercase;text-align:right}
+.l-footer .legal{display:flex;justify-content:space-between;gap:20px;border-top:1px solid rgba(255,255,255,.18);margin-top:64px;padding-top:22px;font-size:14px;font-weight:300;color:#ccc}
+.l-footer .legal b{font-weight:400;color:#fff;text-transform:uppercase}
+@media(max-width:820px){
+ .l-journey{padding:12vh 20px}.l-journey h2{margin-left:0}.l-journey p,.l-journey .cb{margin-left:0}
+ .l-journey .side.a{width:34vw;right:20px;top:6%}.l-journey .side.b{display:none}
+ .l-impress .grid{inset:10vh 16px;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(4,1fr);gap:8px}
+ .l-timeless,.l-mission{padding-left:20px;padding-right:20px}
+ .l-coll .row{padding:26px 20px 44px}.l-cta{padding:4vh 16px 9vh}.l-cta a{height:110px}
+ .l-footer{padding:5vh 20px 28px}.l-footer .cols{flex-direction:column;align-items:flex-start}
+ .l-footer .giant{text-align:left}.l-footer .legal{flex-wrap:wrap}
+ .l-reflect .item{width:210px}
+}
+
 /* ===== DD motion system ===== */
 :root{--ease:cubic-bezier(.16,1,.3,1);--mono:ui-monospace,'SF Mono',Menlo,Consolas,monospace}
 #loader{position:fixed;inset:0;z-index:200;background:#0e2418;color:#fff;display:flex;flex-direction:column;justify-content:center;padding:0 var(--pad);transition:transform .9s cubic-bezier(.65,0,.35,1),border-radius .9s}
@@ -272,102 +350,79 @@ footer .giant h2{will-change:transform}
 </section>
 <div id="stickyEst">Your visit: <b id="stickyTxt">Liquid BBL · Manhattan · $2,800</b></div>
 
-<section id="treatments">
- <div class="split">
-  <div class="ph clip"><img src="assets/inject.jpg" alt="Injectables treatment" data-parallax="0.08"></div>
-  <div class="panel lime">
-   <h3 class="rv">Injectables &amp; BBL</h3><p class="it rv">Natural, never overdone</p>
-   <div class="thumb rv"><img src="assets/bbl.jpg" alt=""></div>
-   <a class="explore rv" href="https://www.joinblvd.com/b/icmedspa/widget#/cart" target="_blank" rel="noopener">Explore +</a>
-   <p class="price rv">Botox full face $850 · Lip filler $450–550 · Liquid BBL from $2,800</p>
-  </div>
- </div>
- <div class="split">
-  <div class="panel cream">
-   <h3 class="rv">Skin &amp; Laser</h3><p class="it rv">Stay beautiful</p>
-   <div class="thumb rv"><img src="assets/facial.jpg" alt=""></div>
-   <a class="explore rv" href="https://www.joinblvd.com/b/icmedspa/widget#/cart" target="_blank" rel="noopener">Explore +</a>
-   <p class="price rv">Morpheus8 from $350 · XERF $2,000–2,500 · Facials $130–200</p>
-  </div>
-  <div class="ph clip"><img src="assets/laser.jpg" alt="Laser skin treatment" data-parallax="0.08"></div>
- </div>
- <div class="split">
-  <div class="ph clip"><img src="assets/headspa.jpg" alt="Head spa ritual" data-parallax="0.08"></div>
-  <div class="panel pale">
-   <h3 class="rv">Wellness &amp; IV</h3><p class="it rv">Close-up smiles</p>
-   <div class="thumb rv"><img src="assets/device.jpg" alt=""></div>
-   <a class="explore rv" href="https://www.joinblvd.com/b/icmedspa/widget#/cart" target="_blank" rel="noopener">Explore +</a>
-   <p class="price rv">IV therapy $150–250 · NAD+ $250 · Head spa $120–380</p>
+<div class="lumen" id="treatments">
+<section class="l-journey">
+ <img class="side a rv-r" src="assets/inject.jpg" alt="Injectable treatment at IC Med Spa">
+ <img class="side b rv-l" src="assets/laser.jpg" alt="Laser treatment at IC Med Spa">
+ <h2 class="serif rv">A <em>(Journey)</em><br>Through <em>Beauty</em></h2>
+ <p class="rv">Step into a world where medicine meets artistry. Here, you are invited to explore signature treatments by Inna Chornokan, RN — where each result reveals meticulous craft, natural balance, and the enduring beauty of you.</p>
+ <a class="circle-btn cb rv" href="#collection"><i>↗</i> Our Treatments</a>
+</section>
+
+<section class="l-impress" id="impressions">
+ <div class="pin">
+  <div class="grid" id="lGrid"></div>
+  <div class="ttl">
+   <div class="script">IC Med Spa</div>
+   <h2 class="serif">Impressions<br><em>Of</em> Beauty</h2>
+   <div class="mark">I ◇ C</div>
   </div>
  </div>
 </section>
 
-<section class="collage" id="collage">
- <div class="sticky">
-  <p>We bring beauty to life through</p>
-  <div class="word" id="cword">Elegance <sup>1</sup></div>
- </div>
- <div class="grid">
-  <figure class="a rv"><img src="assets/inna.jpg" alt="Inna Chornokan, RN — founder"></figure>
-  <figure class="b rv"><img src="assets/portrait.jpg" alt="Natural results"></figure>
-  <figure class="c rv"><img src="assets/facial.jpg" alt="Facial ritual"></figure>
-  <figure class="a rv"><img src="assets/inna-clinic.jpg" alt="Inside IC Med Spa"></figure>
-  <figure class="b rv"><img src="assets/device.jpg" alt="Advanced devices"></figure>
-  <figure class="c rv"><img src="assets/mask.jpg" alt="Skin treatment"></figure>
- </div>
+<section class="l-timeless">
+ <img class="bgimg" src="assets/inna-clinic.jpg" alt="">
+ <h2 class="serif rv">Timeless<br>Beauty</h2>
+ <p class="rv">Each treatment at IC Med Spa embodies both the visual allure and the spirit of natural, never-overdone results.</p>
 </section>
 
-<section class="dither">
- <canvas data-dither="assets/facial.jpg"></canvas>
- <span class="w w1">Curated</span><span class="w w2">Grace</span>
- <span class="w w3">Daily Life</span><span class="w w4">For</span>
- <span class="w w5">The</span><span class="w w6">Simplicity</span>
-</section>
-
-<section class="featured">
- <span class="kicker rv">03 — Signature</span><h2 class="rv">Featured Treatments</h2>
- <div class="cards">
-  <a class="card rv" href="https://www.joinblvd.com/b/icmedspa/widget#/cart" target="_blank" rel="noopener">
-   <div class="ph"><span class="chip">Signature</span><img src="assets/bbl.jpg" alt="Liquid BBL"></div>
-   <h4>Liquid BBL</h4><p class="p">$ 2,800 <span>200 ml · by Inna, RN</span></p></a>
-  <a class="card rv" href="https://www.joinblvd.com/b/icmedspa/widget#/cart" target="_blank" rel="noopener">
-   <div class="ph clip"><img src="assets/inject.jpg" alt="Full face Botox"></div>
-   <h4>Full Face Botox</h4><p class="p">$ 850 <span>upper face $400</span></p></a>
-  <a class="card rv" href="https://www.joinblvd.com/b/icmedspa/widget#/cart" target="_blank" rel="noopener">
-   <div class="ph"><span class="chip">From</span><img src="assets/laser.jpg" alt="Morpheus8"></div>
-   <h4>Morpheus8</h4><p class="p">$ 350 <span>under-eye · full face $750</span></p></a>
+<section class="l-coll" id="collection">
+ <p class="lbl">Our Collection</p><p>↓</p>
+ <h2 class="serif" id="collName">Liquid BBL</h2>
+ <p class="price" id="collPrice">from $2,800</p>
+ <div style="margin-top:26px"><a class="circle-btn" href="https://www.joinblvd.com/b/icmedspa/widget#/cart" target="_blank" rel="noopener"><i>↗</i> Book Treatment</a></div>
+ <img class="frame" id="collImg" src="assets/bbl.jpg" alt="Liquid BBL at IC Med Spa">
+ <div class="row">
+  <div class="arrows"><button id="collPrev" aria-label="Previous treatment">←</button><button id="collNext" aria-label="Next treatment">→</button></div>
+  <a class="circle-btn" href="https://www.joinblvd.com/b/icmedspa/widget#/cart" target="_blank" rel="noopener">Book Visit</a>
  </div>
 </section>
 
-<section class="brands" id="locations">
- <span class="kicker rv">04 — Three homes</span><h2 class="rv">Locations</h2>
- <div class="flow rv">
-  <span class="item"><b>Manhattan</b><span>14 E 60th St, Suite 900<br>Upper East Side · Sun–Fri 9–8<br><span class="status" data-hours="manhattan"></span></span></span>
-  <span class="item"><b>Brooklyn</b><span>1414 Sheepshead Bay Rd, Suite 105<br>Tue–Fri + Sun 10–8<br><span class="status" data-hours="brooklyn"></span></span></span>
-  <span class="item"><b>Staten Island</b><span>3930 Richmond Ave<br>Mon · Wed · Fri 10–6<br><span class="status" data-hours="staten"></span></span></span>
-  <span class="item"><b>Inna, RN</b><span>Founder &amp; injector<br>Manhattan Sun/Tue/Thu</span></span>
- </div>
+<section class="l-ghost">
+ <div class="big rv">IC Med<br>Spa</div>
+ <div class="mark">I ◇ C</div>
+ <p class="since">Upper East Side since</p>
+ <div class="year" id="lYear">©2026</div>
 </section>
 
-<section class="faq">
- <span class="kicker rv">02 — Before you book</span>
- <h2 class="rv">Questions, answered plainly</h2>
- <details class="rv"><summary>Will it look natural?</summary><p>That is the house rule — natural, never overdone. Every injectable plan starts with a free consultation with Inna, RN, and the amount is agreed with you before anything begins.</p></details>
- <details class="rv"><summary>What does it cost, exactly?</summary><p>Prices are printed on this page and in the visit builder above — Botox full face $850, lip filler $450–550, Liquid BBL from $2,800. Your exact quote is confirmed at consultation, before treatment.</p></details>
- <details class="rv"><summary>Where is Inna, and when?</summary><p>Manhattan on Sunday, Tuesday and Thursday; Brooklyn Wednesday and Friday; Staten Island Monday. Liquid BBL days follow the same rotation — pick your location in the builder to see it.</p></details>
- <details class="rv"><summary>How do I book?</summary><p>Online in under a minute through our booking page, or call +1 929 559 1398. The first consultation is free.</p></details>
+<section class="l-mission">
+ <img class="bgimg" src="assets/device.jpg" alt="">
+ <p class="rv">Our mission is to preserve and enhance natural beauty, inviting you to engage with the rich craft of aesthetics through a contemporary, honest practice.</p>
 </section>
 
-<footer id="contact">
- <div class="top">
-  <p class="stmt rv">A medical spa dedicated to natural results, refined aesthetics, and effortless booking.</p>
-  <div class="col"><h5>Address</h5><p>14 E 60th St, Suite 900<br>New York, NY 10022</p></div>
-  <div class="col"><h5>Book</h5><a href="https://www.joinblvd.com/b/icmedspa/widget#/cart" target="_blank" rel="noopener">Book online</a><a href="mailto:innachornokan.med@gmail.com">innachornokan.med@gmail.com</a></div>
-  <div class="col"><h5>Call us</h5><a href="tel:+19295591398">+1 929 559 1398</a><p>Free consultation</p></div>
+<section class="l-reflect" id="locations">
+ <h2 class="serif rv">Reflection <em>Of</em> Beauty</h2>
+ <div class="mq" id="lMq"></div>
+</section>
+
+<section class="l-cta">
+ <a href="https://www.joinblvd.com/b/icmedspa/widget#/cart" target="_blank" rel="noopener">Book Your Visit</a>
+</section>
+
+<footer class="l-footer" id="contact">
+ <div class="cols">
+  <div class="links">
+   <a href="#treatments">Treatments</a>
+   <a href="#collection">Collection</a>
+   <a href="#locations">Locations</a>
+   <span>Manhattan · 14 E 60th St, Suite 900<br>Brooklyn · 1414 Sheepshead Bay Rd<br>Staten Island · 3930 Richmond Ave<br>+1 929 559 1398</span>
+  </div>
+  <div class="giant">IC Med<br>Spa</div>
  </div>
- <div class="legal"><span>IC Med Spa</span><span>© 2026</span><span>Manhattan · Brooklyn · Staten Island</span><span>Book Appointment</span></div>
- <div class="giant"><canvas data-dither="assets/portrait.jpg"></canvas><h2>IC MED SPA</h2></div>
+ <div class="legal"><span>©26 IC Med Spa – All rights reserved</span><b>The essence of natural beauty</b><span>Upper East Side · New York</span></div>
 </footer>
+</div>
+
 
 <script>
 // marquee
@@ -389,6 +444,7 @@ function onScroll(){
  px.forEach(el=>{const r=el.parentElement.getBoundingClientRect();
   if(r.bottom>0&&r.top<vh){const p=(r.top+r.height/2-vh/2)/vh;
    el.style.transform='translateY('+(p*parseFloat(el.dataset.parallax)*vh)+'px)'}});
+ if(!col)return;
  const r=col.getBoundingClientRect(),prog=Math.min(.999,Math.max(0,-r.top/(r.height-vh)));
  const idx=Math.floor(prog*3);
  if(idx!==cur){cur=idx;cw.style.opacity=0;setTimeout(()=>{cw.innerHTML=words[idx][0]+' <sup>'+words[idx][1]+'</sup>';cw.style.opacity=1},160)}
@@ -509,12 +565,12 @@ function motion(){
  prog.style.width=(doc>0?y/doc*100:0)+'%';
  if(y<vh){heroBg.style.transform='scale('+(1.12-y/vh*0.12)+') translateY('+(y*0.28)+'px)';
   heroH.style.transform='translateY('+(y*0.35)+'px)';heroH.style.opacity=1-y/vh*0.9}
- const dr=dSec.getBoundingClientRect();
- if(dr.bottom>0&&dr.top<vh){const p=1-Math.min(1,Math.max(0,dr.top/vh));
+ const dr=dSec?dSec.getBoundingClientRect():null;
+ if(dr&&dr.bottom>0&&dr.top<vh){const p=1-Math.min(1,Math.max(0,dr.top/vh));
   dWords.forEach((w,i)=>{const dir=i%2?1:-1;
    w.style.transform='translateX('+(dir*(1-p)*90)+'px)';w.style.opacity=0.25+p*0.75})}
- const gr=giant.parentElement.getBoundingClientRect();
- if(gr.bottom>0&&gr.top<vh){const p=1-Math.min(1,Math.max(0,gr.top/vh));
+ const gr=giant?giant.parentElement.getBoundingClientRect():null;
+ if(gr&&gr.bottom>0&&gr.top<vh){const p=1-Math.min(1,Math.max(0,gr.top/vh));
   giant.style.transform='translateY('+((1-p)*46)+'%)'}
  const vel=Math.min(3,Math.abs(y-lastY)/14);lastY=y;
  const nb=mqBoost+((1+vel)-mqBoost)*0.08;if(Math.abs(nb-mqBoost)>0.02){mqBoost=nb;mq.style.animationDuration=(18/mqBoost)+'s'}
@@ -540,5 +596,51 @@ if(!reduced&&matchMedia('(pointer:fine)').matches){
   book.style.transform='translate('+((e.clientX-r.left-r.width/2)*0.25)+'px,'+((e.clientY-r.top-r.height/2)*0.35)+'px)'});
  book.addEventListener('mouseleave',()=>book.style.transform='');
 }
+
+/* ===== Lumen sections (own code) ===== */
+(function(){
+ const imgs=['bbl','inject','laser','mask','facial','headspa','device','portrait','inna','inna-white','inna-clinic','hero.webp'];
+ const grid=document.getElementById('lGrid');
+ imgs.forEach(n=>{const im=document.createElement('img');
+  im.src='assets/'+(n.includes('.')?n:n+'.jpg');im.alt='IC Med Spa treatment';im.loading='lazy';grid.appendChild(im)});
+ const cells=[...grid.children];
+ const seed=cells.map((_,i)=>({x:((i*37)%70-35),y:((i*53)%60-30),r:((i*29)%36-18),s:.55+((i*13)%40)/100}));
+ const sec=document.getElementById('impressions'),year=document.getElementById('lYear');
+ function scrub(){
+  const vh=innerHeight,r=sec.getBoundingClientRect();
+  const p=Math.min(1,Math.max(0,-r.top/(sec.offsetHeight-vh)));
+  const e=p*p*(3-2*p);
+  cells.forEach((c,i)=>{const s=seed[i];
+   c.style.transform='translate('+(s.x*(1-e))+'vw,'+(s.y*(1-e))+'vh) rotate('+(s.r*(1-e))+'deg) scale('+(s.s+(1-s.s)*e)+')';
+   c.style.opacity=.25+.75*e});
+  const yr=year.getBoundingClientRect();
+  if(yr.bottom>0&&yr.top<vh){const q=1-Math.min(1,Math.max(0,yr.top/vh));
+   year.style.transform='scale('+(0.35+q*0.85)+')';year.style.opacity=.35+q*.65}
+  requestAnimationFrame(scrub);
+ }
+ if(!reduced)requestAnimationFrame(scrub);else cells.forEach(c=>c.style.opacity=1);
+ // collection slider
+ const COLL=[
+  {n:'Liquid BBL',p:'from $2,800',img:'assets/bbl.jpg'},
+  {n:'Injectables',p:'Botox full face $850',img:'assets/inject.jpg'},
+  {n:'Skin & Laser',p:'Morpheus8 from $350',img:'assets/laser.jpg'},
+  {n:'Signature Facial',p:'$130–200',img:'assets/facial.jpg'},
+  {n:'Head Spa Ritual',p:'$120–380',img:'assets/headspa.jpg'}];
+ let ci=0;const cN=document.getElementById('collName'),cP=document.getElementById('collPrice'),cI=document.getElementById('collImg');
+ function show(d){ci=(ci+d+COLL.length)%COLL.length;cI.style.opacity=0;
+  setTimeout(()=>{cN.textContent=COLL[ci].n;cP.textContent=COLL[ci].p;cI.src=COLL[ci].img;cI.alt=COLL[ci].n+' at IC Med Spa';cI.style.opacity=1},260)}
+ document.getElementById('collPrev').onclick=()=>show(-1);
+ document.getElementById('collNext').onclick=()=>show(1);
+ // reflection marquee
+ const ITEMS=[
+  ['Liquid BBL','Signature contour','from $2,800','bbl'],['Full Face Botox','Injectables','$850','inject'],
+  ['Morpheus8','Skin tightening','from $350','device'],['Laser','Skin & laser','from $35','laser'],
+  ['Signature Facial','Skin ritual','$130–200','facial'],['Head Spa','Wellness ritual','$120–380','headspa'],
+  ['Manhattan','14 E 60th St, Suite 900','Sun–Fri 9–8','inna-clinic'],['Brooklyn','1414 Sheepshead Bay Rd','Tue–Fri + Sun 10–8','portrait'],
+  ['Staten Island','3930 Richmond Ave','Mon · Wed · Fri 10–6','inna-white'],['Inna Chornokan, RN','Founder & injector','Free consultation','inna']];
+ const mq=document.getElementById('lMq');
+ [...ITEMS,...ITEMS].forEach(([t,a,b,img])=>{const d=document.createElement('div');d.className='item';
+  d.innerHTML='<img src="assets/'+img+'.jpg" alt="'+t+'" loading="lazy"><h3>'+t+'</h3><p>'+a+'<br>'+b+'</p>';mq.appendChild(d)});
+})();
 </script>
 </body></html>
