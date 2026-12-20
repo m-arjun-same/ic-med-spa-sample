@@ -162,7 +162,7 @@ function render(){
  [...catsEl.children].forEach((el,i)=>el.classList.toggle('on',i===bi));
 }
 BOOKS.forEach((b,i)=>{const btn=document.createElement('button');btn.textContent=b.cat;
- btn.onclick=()=>{bi=i;pg=0;render()};catsEl.appendChild(btn)});
+ btn.onclick=()=>{bi=i;cur=i;pg=0;render();place();const r=document.getElementById('reader');r.style.display='flex';r.scrollIntoView({behavior:'smooth'})};catsEl.appendChild(btn)});
 prev.onclick=()=>{if(pg>0){pg--;render()}};
 next.onclick=()=>{if(pg<4){pg++;render()}};
 addEventListener('keydown',e=>{if(e.key==='ArrowRight')next.onclick();if(e.key==='ArrowLeft')prev.onclick()});
