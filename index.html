@@ -178,7 +178,7 @@ footer .legal{border-top:1px solid #333;margin-top:44px;padding-top:22px;display
    <div class="rv"><h3>One guest at a time</h3><p>Private rooms, unhurried appointments, honest timelines.</p></div>
    <div class="rv"><h3>Made to last</h3><p>Natural dosing and aftercare that protects your result.</p></div>
   </div></div>
- <img class="rv-c" src="assets/inna-clinic.jpg" alt="Inside IC Med Spa Upper East Side">
+ <img src="assets/inna-clinic.jpg" alt="Inside IC Med Spa Upper East Side">
 </section>
 
 <section class="founder">
@@ -251,7 +251,7 @@ footer .legal{border-top:1px solid #333;margin-top:44px;padding-top:22px;display
 </footer>
 <img id="svcImg" alt="">
 <script>
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.14});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.05});
 const svcImg=document.getElementById('svcImg');
 const svcPics=['assets/inject.jpg','assets/bbl.jpg','assets/device.jpg','assets/facial.jpg','assets/headspa.jpg','assets/mask.jpg'];
 document.querySelectorAll('.svc a.row').forEach((r,i)=>{
