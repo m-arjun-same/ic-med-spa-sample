@@ -306,8 +306,8 @@ footer .giant h2{position:absolute;left:0;right:0;bottom:-.12em;color:#fff;font-
 .l-cta a:hover{background-size:100% 100%;color:#020202}
 @media(max-width:820px){#nav .bar{padding:18px 20px;gap:20px}#nav .menu{gap:20px}.book{right:20px;top:12px;padding:9px 16px}#nav .menu a:nth-child(3){display:none}}
 
-.l-impress .grid{z-index:1}.l-impress .ttl{position:relative;z-index:5;pointer-events:none}
-.l-coll .layer{transition:transform .65s cubic-bezier(.625,.05,0,1),opacity .65s}
+.l-impress .grid{z-index:1;perspective:1312px}.l-impress .grid img{transform-style:preserve-3d}.l-impress .ttl{position:relative;z-index:5;pointer-events:none}
+.l-coll .layer{transition:transform 1s cubic-bezier(.625,.05,0,1),opacity 1s}
 .l-ghost .year{transform-origin:50% 55%}
 .l-journey .side{will-change:transform}
 /* ===== DD motion system ===== */
@@ -708,19 +708,19 @@ if(!reduced&&matchMedia('(pointer:fine)').matches){
  const sec=document.getElementById('impressions'),year=document.getElementById('lYear');
  function scrub(){
   const vh=innerHeight,r=sec.getBoundingClientRect();
-  const p=Math.min(1,Math.max(0,-r.top/(sec.offsetHeight-vh)));
+  const tp=Math.min(1,Math.max(0,-r.top/(sec.offsetHeight-vh)));window._sp=(window._sp||0)+(tp-(window._sp||0))*0.2;const p=window._sp;
   const gr=grid.getBoundingClientRect(),cx=innerWidth/2,cy=innerHeight/2;
   cells.forEach((c,i)=>{
    const lp=Math.min(1,Math.max(0,p*1.35-i*0.028)),e=lp*lp*(3-2*lp),s=seed[i];
    const cr=c.getBoundingClientRect();
    const dx=(cx-(cr.left+cr.width/2))*(1-e),dy=(cy-(cr.top+cr.height/2))*(1-e);
-   c.style.transform='translate('+dx+'px,'+dy+'px) rotate('+(s.r*(1-e))+'deg) scale('+(0.12+0.88*e)+')';
+   c.style.transform='translate('+dx+'px,'+dy+'px) translateZ('+(-1600*(1-e))+'px) rotateX('+((dy>0?-1:1)*38*(1-e))+'deg) rotateY('+((dx>0?1:-1)*38*(1-e))+'deg) scale('+(0.4+0.6*e)+')';
    c.style.opacity=Math.min(1,e*2)});
   const ttl=sec.querySelector('.ttl');
   ttl.style.transform='scale('+(1-p*0.12)+')';ttl.style.opacity=1-Math.max(0,p-0.55)*1.6;
   const yr=year.getBoundingClientRect();
   if(yr.bottom>0&&yr.top<vh){const q=1-Math.min(1,Math.max(0,yr.top/vh));
-   year.style.transform='scale('+(0.35+q*q*3.4)+')';year.style.opacity=q<0.75?.35+q*.85:Math.max(0,1-(q-0.75)*4)}
+   year.style.fontSize=(8+q*92)+'vmax';year.style.transform='translateY('+(q*20)+'%) scale('+(1+q*0.3)+')';year.style.opacity=q<0.8?.35+q*.8:Math.max(0,1-(q-0.8)*5)}
   requestAnimationFrame(scrub);
  }
  if(!reduced)requestAnimationFrame(scrub);else cells.forEach(c=>c.style.opacity=1);
@@ -734,10 +734,10 @@ if(!reduced&&matchMedia('(pointer:fine)').matches){
  let ci=0;const cN=document.getElementById('collName'),cP=document.getElementById('collPrice'),cI=document.getElementById('collImg');
  const layer=document.getElementById('collLayer');let busy=false;
  function show(d){if(busy)return;busy=true;ci=(ci+d+COLL.length)%COLL.length;
-  layer.style.transform='translateY(-90px)';layer.style.opacity=0;
+  layer.style.transform='translateY(-100%)';layer.style.opacity=0;
   setTimeout(()=>{cN.textContent=COLL[ci].n;cP.textContent=COLL[ci].p;cI.src=COLL[ci].img;cI.alt=COLL[ci].n+' at IC Med Spa';
-   layer.style.transition='none';layer.style.transform='translateY(110px)';
-   requestAnimationFrame(()=>requestAnimationFrame(()=>{layer.style.transition='';layer.style.transform='translateY(0)';layer.style.opacity=1;setTimeout(()=>busy=false,680)}))},660)}
+   layer.style.transition='none';layer.style.transform='translateY(100%)';
+   requestAnimationFrame(()=>requestAnimationFrame(()=>{layer.style.transition='';layer.style.transform='translateY(0)';layer.style.opacity=1;setTimeout(()=>busy=false,1020)}))},1010)}
  document.getElementById('collPrev').onclick=()=>show(-1);
  document.getElementById('collNext').onclick=()=>show(1);
  // reflection marquee
