@@ -58,9 +58,9 @@ footer{text-align:center;padding:0 20px 54px;color:#777;font-size:13px;line-heig
  .num{margin-top:16px}
 }
 
-.shelf{position:relative;height:560px;perspective:1600px;overflow:hidden;cursor:grab}
+.shelf{position:relative;height:560px;perspective:1600px;overflow:hidden;cursor:grab;touch-action:pan-y;user-select:none;-webkit-user-select:none}
 .shelf:active{cursor:grabbing}
-.sbook{position:absolute;left:50%;top:50%;width:300px;aspect-ratio:.68;transform-style:preserve-3d;transition:transform .8s cubic-bezier(.2,.7,.2,1),opacity .8s;color:#fff;padding:28px;display:flex;flex-direction:column;align-items:center;text-align:center;box-shadow:0 40px 70px rgba(0,0,0,.35)}
+.sbook{pointer-events:auto;position:absolute;left:50%;top:50%;width:300px;aspect-ratio:.68;transform-style:preserve-3d;transition:transform .8s cubic-bezier(.2,.7,.2,1),opacity .8s;color:#fff;padding:28px;display:flex;flex-direction:column;align-items:center;text-align:center;box-shadow:0 40px 70px rgba(0,0,0,.35)}
 .sbook img{width:62%;aspect-ratio:.85;object-fit:cover;margin:22px 0}
 .sbook h2{font-family:SerifL,serif;font-weight:300;font-size:34px;letter-spacing:.12em;text-transform:uppercase;line-height:1.1}
 .sbook .vol{letter-spacing:.3em;font-size:10px;text-transform:uppercase}
@@ -184,10 +184,15 @@ function place(){[...shelf.children].forEach((el,i)=>{
  el.style.opacity=Math.abs(o)>2?0:1-Math.abs(o)*.38;
  el.style.zIndex=10-Math.abs(o);el.style.pointerEvents=Math.abs(o)>2?'none':'auto'})}
 place();
-let dragX=null;
-shelf.addEventListener('pointerdown',e=>dragX=e.clientX);
-addEventListener('pointerup',e=>{if(dragX===null)return;const d=e.clientX-dragX;
- if(d<-50)cur=(cur+1)%6;if(d>50)cur=(cur+5)%6;dragX=null;place()});
+let dragX=null,moved=false;
+shelf.addEventListener('pointerdown',e=>{dragX=e.clientX;moved=false;
+ shelf.setPointerCapture(e.pointerId)});
+shelf.addEventListener('pointermove',e=>{if(dragX===null)return;
+ const d=e.clientX-dragX;
+ if(Math.abs(d)>36){moved=true;cur=(cur+(d<0?1:5))%6;dragX=e.clientX;place()}});
+shelf.addEventListener('pointerup',()=>{dragX=null});
+shelf.addEventListener('pointercancel',()=>{dragX=null});
+shelf.addEventListener('click',e=>{if(moved){e.stopPropagation();e.preventDefault();moved=false}},true);
 shelf.addEventListener('wheel',e=>{e.preventDefault();
  cur=(cur+(e.deltaY>0?1:5))%6;place()},{passive:false});
 render();
