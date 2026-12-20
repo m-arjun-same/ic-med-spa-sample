@@ -195,6 +195,14 @@ footer .legal{border-top:1px solid #333;margin-top:44px;padding-top:22px;display
 #intro .nm{letter-spacing:.4em;font-size:12px;text-transform:uppercase;text-align:center}
 #cursor{position:fixed;z-index:190;width:10px;height:10px;border-radius:50%;background:var(--copper);pointer-events:none;transform:translate(-50%,-50%)}
 @media(pointer:coarse){#cursor{display:none}}
+
+.salon{background:var(--ink);padding:16vh var(--pad);display:grid;grid-template-columns:1fr 1fr;gap:6vw;align-items:center}
+.salon h2{font-family:'Bodoni Moda',serif;font-weight:400;font-size:clamp(52px,6vw,96px);line-height:1.02}
+.salon p{line-height:1.8;color:#ddd;margin:28px 0;max-width:480px}
+.salon img{width:100%;aspect-ratio:.9;object-fit:cover}
+section.bone,.founder,.looks{padding-top:16vh;padding-bottom:16vh}
+.looks .grid{grid-template-columns:repeat(4,1fr)}
+@media(max-width:820px){.salon{grid-template-columns:1fr}}
 </style></head><body>
 <script>setTimeout(()=>{const i=document.getElementById("intro");if(i){i.classList.add("done");setTimeout(()=>i.remove(),1100)}},2400)</script><div id="intro"><div><div class="nm">IC Med Spa</div><div class="pct">000</div></div></div><div id="cursor"></div><div id="prog"></div><nav><div class="links"><a href="treatments.html">Treatments</a><a href="#house">The House</a><a href="#looks">Results</a><a href="#visit">Visit</a></div>
 <a class="logo" href="#">IC MED SPA</a>
@@ -256,6 +264,10 @@ footer .legal{border-top:1px solid #333;margin-top:44px;padding-top:22px;display
   <figure class="rv"><img src="assets/inject.jpg" alt="Injectable treatment"><figcaption>Injectables<span>Face</span></figcaption></figure>
   <figure class="rv"><img src="assets/facial.jpg" alt="Signature facial"><figcaption>Signature Facial<span>Skin</span></figcaption></figure>
   <figure class="rv"><img src="assets/headspa.jpg" alt="Head spa ritual"><figcaption>Head Spa<span>Ritual</span></figcaption></figure>
+ <figure class="rv"><img src="assets/laser.jpg" alt="Laser treatment"><figcaption>Laser<span>Skin</span></figcaption></figure>
+  <figure class="rv"><img src="assets/mask.jpg" alt="IV wellness"><figcaption>IV Therapy<span>Wellness</span></figcaption></figure>
+  <figure class="rv"><img src="assets/device.jpg" alt="Morpheus8 device"><figcaption>Morpheus8<span>Renewal</span></figcaption></figure>
+  <figure class="rv"><img src="assets/portrait.jpg" alt="Natural result"><figcaption>Natural<span>Signature</span></figcaption></figure>
  </div>
 </section>
 
@@ -270,6 +282,11 @@ footer .legal{border-top:1px solid #333;margin-top:44px;padding-top:22px;display
  <h3>More glow starts here.</h3><p>A signature facial, a cool finish and skin that photographs like a filter. From $130.</p>
  <p style="margin-top:26px"><a class="btn" href="treatments.html" style="color:var(--ink)">Discover the ritual</a></p></div></section>
 
+<section class="salon"><div><div class="kick rv">The Address</div>
+<h2 class="rv">An address worth <em>the drive.</em></h2>
+<p class="rv">14 E 60th Street, Suite 900 — steps from Central Park. Private rooms, calm light, and a team that knows your name before your treatment.</p>
+<a class="btn rv" href="https://www.joinblvd.com/b/icmedspa/widget#/cart" target="_blank" rel="noopener">Plan your visit →</a></div>
+<img src="assets/inna-clinic.jpg" alt="IC Med Spa Upper East Side interior"></section>
 <section class="visit2" id="visit"><img src="assets/headspa.jpg" alt="IC Med Spa ritual room">
 <div class="txt"><div class="kick rv">Your Visit</div>
 <h2 class="rv">Four acts,<br><em>no rush.</em></h2>
