@@ -1,788 +1,203 @@
-<!doctype html>
-<html lang="en"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>IC Med Spa Upper East Side NYC | Botox, Liquid BBL, Laser & Skin Treatments</title>
-<meta name="description" content="IC Med Spa on the Upper East Side, Manhattan — natural Botox, dermal filler, non-surgical Liquid BBL, Morpheus8, laser hair removal, facials and IV therapy by Inna Chornokan, RN. Also in Brooklyn and Staten Island. Book online.">
-<meta name="keywords" content="med spa Upper East Side, Botox Manhattan, Liquid BBL NYC, dermal filler New York, Morpheus8 NYC, laser hair removal Manhattan, facial Upper East Side, IV therapy NYC, IC Med Spa">
-<link rel="canonical" href="https://m-arjun-same.github.io/ic-med-spa-sample/">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"MedicalBusiness","name":"IC Med Spa","telephone":"+1-929-559-1398","email":"innachornokan.med@gmail.com","address":{"@type":"PostalAddress","streetAddress":"14 E 60th St Suite 900","addressLocality":"New York","addressRegion":"NY","postalCode":"10022"},"openingHours":"Su-Fr 09:00-20:00","priceRange":"$$"}</script>
-<meta property="og:title" content="IC Med Spa — Upper East Side, Manhattan">
-<meta property="og:description" content="Natural results, honest prices. Botox from $400, Liquid BBL from $2,800. Now open at 14 E 60th St, Upper East Side.">
-<meta property="og:image" content="https://m-arjun-same.github.io/ic-med-spa-sample/assets/hero.webp">
-<meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="assets/hero.webp">
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>IC Med Spa Upper East Side NYC | Botox, Liquid BBL, Laser & Skin</title>
+<meta name="description" content="IC Med Spa, Upper East Side Manhattan — natural Botox, filler, non-surgical Liquid BBL, Morpheus8, laser, facials, head spa and IV therapy by Inna Chornokan, RN. Brooklyn & Staten Island too. Book online.">
+<meta property="og:title" content="IC Med Spa — Upper East Side"><meta property="og:description" content="Natural results, honest prices. Now open 14 E 60th St, Manhattan.">
+<meta property="og:image" content="assets/hero.webp"><meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"MedicalBusiness","name":"IC Med Spa","telephone":"+1-929-559-1398","address":{"@type":"PostalAddress","streetAddress":"14 E 60th St Suite 900","addressLocality":"New York","addressRegion":"NY","postalCode":"10022"}}</script>
 <style>
-@font-face{font-family:Clash;src:url(fonts/clash-400.woff2) format('woff2');font-weight:400;font-display:swap}
-@font-face{font-family:Clash;src:url(fonts/clash-500.woff2) format('woff2');font-weight:500;font-display:swap}
-@font-face{font-family:Clash;src:url(fonts/clash-600.woff2) format('woff2');font-weight:600;font-display:swap}
-@font-face{font-family:Inter;src:url(fonts/inter-300.woff2) format('woff2');font-weight:300;font-display:swap}
-@font-face{font-family:Inter;src:url(fonts/inter-300i.woff2) format('woff2');font-weight:300;font-style:italic;font-display:swap}
-@font-face{font-family:Inter;src:url(fonts/inter-400.woff2) format('woff2');font-weight:400;font-display:swap}
-:root{--lime:#c3e794;--pale:#d7e2c1;--sage:#cacab0;--deep:#486e46;--cream:#f7f5ed;--mint:#f0f7ed;--meta:#483f36;--pad:32px}
-*{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{font-family:Clash,sans-serif;color:#000;background:#fff;overflow-x:clip}html{overflow-x:clip}
-img{display:block;width:100%;height:100%;object-fit:cover}
-a{color:inherit;text-decoration:none}
-.rv{opacity:0;transform:translateY(36px);transition:opacity .4s ease,transform .4s ease}
+@font-face{font-family:SerifL;src:url(fonts/cormorant-garamond-300-normal.woff2)}
+@font-face{font-family:SerifL;font-style:italic;src:url(fonts/cormorant-garamond-300-italic.woff2)}
+@font-face{font-family:ScriptL;src:url(fonts/pinyon-script-400-normal.woff2)}
+@font-face{font-family:Inter;src:url(fonts/inter-300.woff2);font-weight:300}
+@font-face{font-family:Inter;src:url(fonts/inter-400.woff2);font-weight:400}
+:root{--ink:#0E0D0C;--bone:#F2EFEB;--stone:#9C958E;--mist:#CFCAC4;--muted:#55504B;--copper:#C0612B;--pad:clamp(20px,4.2vw,64px);--ease:cubic-bezier(.2,.7,.2,1)}
+*{margin:0;box-sizing:border-box}html{scroll-behavior:smooth}
+body{background:var(--ink);color:#fff;font-family:Inter,sans-serif;font-weight:300;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block}
+.serif{font-family:SerifL,serif;font-weight:300}.serif em{font-style:italic}
+.kick{letter-spacing:.32em;font-size:11px;text-transform:uppercase;color:var(--copper)}
+.rv{opacity:0;transform:translateY(36px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
 .rv.in{opacity:1;transform:none}
-/* nav box */
-nav{position:fixed;top:16px;left:var(--pad);z-index:50;width:300px;background:#fff;border:1px solid #e6e6da}
-nav .bar{display:flex;justify-content:space-between;align-items:center;padding:12px 16px;cursor:pointer}
-nav .logo{font-weight:500;font-size:16px;letter-spacing:.02em}
-nav .burger{width:24px;height:10px;position:relative}
-nav .burger i{position:absolute;left:0;width:100%;height:1.5px;background:#000;transition:.35s}
-nav .burger i:first-child{top:0}nav .burger i:last-child{bottom:0}
-nav.open .burger i:first-child{top:4px;transform:rotate(0)}
-nav.open .burger i:last-child{opacity:0}
-nav .menu{max-height:0;overflow:hidden;transition:max-height .45s cubic-bezier(.65,0,.35,1)}
-nav.open .menu{max-height:420px}
-nav .menu a{display:flex;justify-content:space-between;padding:9px 16px;font-weight:600;font-size:15px;text-transform:uppercase}
-nav .menu a:hover{color:var(--deep)}
-nav .menu p{padding:56px 16px 90px;font-family:Inter;font-weight:300;font-size:14px}
-.book{position:fixed;right:var(--pad);bottom:64px;z-index:50;background:#000;color:var(--lime);font-weight:600;font-size:14px;letter-spacing:.04em;padding:13px 22px;text-transform:uppercase}
-.book:hover{background:var(--deep);color:#fff}
-/* hero */
-.hero{position:relative;height:100svh;min-height:640px;overflow:hidden;background:#123c33}
-.hero .bg{position:absolute;inset:-6% 0;will-change:transform}
-.hero .bg img{object-position:center 22%}
-.hero .ues{position:absolute;top:120px;right:var(--pad);color:var(--lime);font-size:40px;font-weight:500;text-transform:uppercase;text-align:right;line-height:1.15}
-.hero .row{position:absolute;left:var(--pad);right:var(--pad);top:50%;display:flex;justify-content:space-between;color:#fff;font-size:16px;font-weight:500;text-transform:uppercase;padding-bottom:14px;border-bottom:1px dashed rgba(255,255,255,.85)}
-.hero h1{position:absolute;left:var(--pad);right:var(--pad);bottom:34px;color:#fff;font-weight:400;font-size:13.6vw;line-height:1;white-space:nowrap;letter-spacing:-.01em}
-.marquee{background:var(--lime);overflow:hidden;padding:10px 0;border-bottom:1px solid #000}
-.marquee .track{display:flex;gap:48px;width:max-content;animation:mq 18s linear infinite;font-weight:600;text-transform:uppercase;font-size:15px;white-space:nowrap}
-@keyframes mq{to{transform:translateX(-50%)}}
-/* atelier */
-.atelier{padding:110px var(--pad) 90px;text-align:center;background:#fff}
-.atelier h2{font-size:48px;font-weight:500;text-transform:uppercase;line-height:1.4}
-.atelier .sub{font-family:Inter;font-weight:300;font-style:italic;font-size:32px;line-height:1.4}
-.atelier .pair{display:flex;gap:24px;justify-content:center;margin:56px auto 48px;max-width:680px}
-.atelier figure{width:320px;text-align:left}
-.atelier figure .ph{height:487px;overflow:hidden}
-.atelier figure img{transition:transform .6s cubic-bezier(.16,1,.3,1)}
-.atelier figure:hover img{transform:scale(1.05)}
-.atelier figcaption{margin-top:14px;font-size:15px;font-weight:500;text-transform:uppercase}
-.atelier figcaption span{display:block;font-family:Inter;font-weight:300;font-style:italic;text-transform:none;font-size:14px;margin-top:3px}
-.atelier .close{display:flex;align-items:center;gap:28px;justify-content:center;font-family:Inter;font-weight:300;font-style:italic;font-size:32px}
-.atelier .close i{flex:0 1 420px;border-top:1px solid #000}
-/* splits */
-.split{display:grid;grid-template-columns:1fr 1fr;min-height:100svh}
-.split .ph{overflow:hidden;position:relative}
-.split .ph img{position:absolute;inset:-8% 0;height:116%;will-change:transform}
-.split .panel{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:70px 32px;gap:8px}
-.split h3{font-size:40px;font-weight:500;text-transform:uppercase}
-.split .it{font-family:Inter;font-weight:300;font-style:italic;font-size:16px}
-.split .thumb{width:200px;height:120px;overflow:hidden;margin-top:16vh}
-.split .thumb img{transition:transform .6s cubic-bezier(.16,1,.3,1)}
-.split .panel:hover .thumb img{transform:scale(1.08)}
-.split .explore{font-size:14px;font-weight:500;text-transform:uppercase;margin-top:16px;letter-spacing:.05em}
-.split .price{font-family:Inter;font-weight:300;font-size:14px;color:var(--meta)}
-.lime{background:var(--lime)}.cream{background:var(--cream)}.pale{background:var(--pale)}
-/* collage */
-.collage{background:var(--deep);color:var(--pale);display:grid;grid-template-columns:1fr 1.6fr;padding:0 var(--pad)}
-.collage .sticky{position:sticky;top:0;height:100svh;display:flex;flex-direction:column;justify-content:center}
-.collage .sticky p{font-size:36px;font-weight:500;text-transform:uppercase;line-height:1.45;max-width:420px}
-.collage .word{color:var(--lime);font-size:44px;text-transform:uppercase;font-weight:500;transition:opacity .3s}
-.collage .word sup{font-family:Inter;font-weight:300;font-style:italic;font-size:20px}
-.collage .grid{display:grid;grid-template-columns:1fr 1fr;gap:120px 32px;padding:16vh 0}
-.collage .grid figure{overflow:hidden}
-.collage .grid figure:nth-child(even){margin-top:180px}
-.collage .grid .a{aspect-ratio:4/3}.collage .grid .b{aspect-ratio:3/4}.collage .grid .c{aspect-ratio:1/1}
-.collage .grid img{transition:transform .6s cubic-bezier(.16,1,.3,1)}
-.collage .grid figure:hover img{transform:scale(1.05)}
-/* dither */
-.dither{position:relative;height:100svh;min-height:600px;overflow:hidden;background:#2c4a34}
-.dither canvas{position:absolute;inset:0;width:100%;height:100%}
-.dither .w{position:absolute;color:var(--lime);font-size:48px;font-weight:500;text-transform:uppercase;z-index:2}
-.dither .w1{top:15%;left:var(--pad)}.dither .w2{top:15%;right:var(--pad)}
-.dither .w3{top:46%;left:var(--pad)}.dither .w4{top:46%;right:var(--pad)}
-.dither .w5{bottom:14%;left:var(--pad)}.dither .w6{bottom:14%;right:var(--pad)}
-/* featured */
-.featured{background:var(--mint);padding:100px var(--pad) 110px}
-.featured h2,.brands h2{font-size:36px;font-weight:500;text-transform:uppercase;color:var(--meta);margin-bottom:44px}
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
-.card .ph{position:relative;aspect-ratio:4/3.4;overflow:hidden}
-.card img{transition:transform .6s cubic-bezier(.16,1,.3,1)}
-.card:hover img{transform:scale(1.06)}
-.card .chip{position:absolute;top:14px;left:14px;background:#fff;font-size:14px;font-weight:600;padding:5px 10px;text-transform:uppercase}
-.card h4{font-size:16px;font-weight:500;text-transform:uppercase;margin-top:18px}
-.card .p{font-size:16px;font-weight:500;margin-top:5px}
-.card .p span{font-family:Inter;font-weight:300;font-size:13px;color:var(--meta)}
-/* brands = locations */
-.brands{background:var(--pale);padding:100px var(--pad) 120px}
-.brands .flow{border-top:1px dashed var(--meta);padding-top:44px;line-height:1.25}
-.brands .item{display:inline-block;margin:0 44px 30px 0;vertical-align:top}
-.brands .item b{font-size:48px;font-weight:500;text-transform:uppercase}
-.brands .item span{display:inline-block;font-size:14px;color:var(--meta);margin-left:12px;line-height:1.45;vertical-align:top;padding-top:10px}
-/* footer */
-footer{background:#000;color:#fff;padding:90px var(--pad) 0}
-footer .top{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:40px;padding-bottom:150px}
-footer .stmt{color:var(--lime);font-size:36px;font-weight:500;text-transform:uppercase;line-height:1.45}
-footer h5{font-size:15px;font-weight:600;text-transform:uppercase;margin-bottom:14px}
-footer .col p,footer .col a{font-family:Inter;font-weight:300;font-size:16px;line-height:1.55;display:block}
-footer .col a:hover{color:var(--lime)}
-footer .legal{display:flex;justify-content:space-between;border-top:1px dashed var(--lime);padding:20px 0;color:var(--lime);font-size:15px;text-transform:uppercase;flex-wrap:wrap;gap:14px}
-footer .giant{position:relative;height:44vw;max-height:560px;overflow:hidden}
-footer .giant canvas{position:absolute;inset:0;width:100%;height:100%}
-footer .giant h2{position:absolute;left:0;right:0;bottom:-.12em;color:#fff;font-weight:400;font-size:13.6vw;line-height:1;white-space:nowrap;text-align:center}
+nav{position:fixed;inset:0 0 auto;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:26px var(--pad);mix-blend-mode:difference;color:#fff}
+nav .links{display:flex;gap:38px;font-size:12px;letter-spacing:.22em;text-transform:uppercase}
+nav .logo{font-family:SerifL,serif;font-size:24px;letter-spacing:.34em}
+nav .reserve{border:1px solid #fff;padding:12px 26px;font-size:12px;letter-spacing:.22em;text-transform:uppercase}
+nav .reserve:hover{background:var(--copper);border-color:var(--copper)}
+.cover{position:relative;min-height:100svh;padding:120px var(--pad) 0;overflow:clip}
+.cover .name{position:relative;z-index:2;font-family:SerifL,serif;font-size:clamp(70px,15.5vw,240px);line-height:.9;text-align:center;letter-spacing:.04em;white-space:nowrap}
+.cover .name .out{color:transparent;-webkit-text-stroke:1px #fff}
+.cover .portrait{position:absolute;z-index:1;left:50%;top:17%;transform:translateX(-50%);width:min(560px,42vw);aspect-ratio:.78;object-fit:cover}
+.cover .left{position:absolute;left:var(--pad);bottom:9%;max-width:300px;z-index:3}
+.cover .left h2{font-family:SerifL,serif;font-weight:300;font-size:40px;line-height:1.08;margin:16px 0}
+.cover .left p{line-height:1.65;color:#ddd}
+.cover .right{position:absolute;right:var(--pad);bottom:9%;text-align:right;z-index:3}
+.cover .right .no{font-family:SerifL,serif;font-style:italic;font-size:84px;color:var(--copper);line-height:1}
+.cover .right p{letter-spacing:.26em;font-size:11px;text-transform:uppercase;line-height:1.9;margin:10px 0 26px}
+.btn{display:inline-block;border:1px solid currentColor;padding:16px 34px;font-size:12px;letter-spacing:.24em;text-transform:uppercase;transition:.4s}
+.btn:hover{background:var(--copper);border-color:var(--copper);color:#fff}
+.badge{position:fixed;right:26px;bottom:26px;z-index:60;width:104px;height:104px;border-radius:50%;background:var(--copper);color:#fff;display:grid;place-items:center;font-size:10px;letter-spacing:.2em;text-align:center;text-transform:uppercase;animation:spin 14s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.strip{background:var(--bone);color:var(--ink);padding:26px var(--pad);display:flex;gap:60px;overflow:hidden;white-space:nowrap;font-family:SerifL,serif;font-size:24px}
+.strip span{animation:mq 26s linear infinite;display:inline-block;padding-right:60px}
+@keyframes mq{to{transform:translateX(-100%)}}
+section.bone{background:var(--bone);color:var(--ink);padding:14vh var(--pad)}
+.house{display:grid;grid-template-columns:1.1fr .9fr;gap:6vw;align-items:center}
+.house h2,.svc h2,.looks h2,.visit h2{font-family:SerifL,serif;font-weight:300;font-size:clamp(48px,6vw,92px);line-height:1.02}
+.house p{line-height:1.75;color:var(--muted);margin:26px 0;max-width:520px}
+.house .cols{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:44px}
+.house .cols h3{font-family:SerifL,serif;font-weight:300;font-size:26px;margin-bottom:10px}
+.house .cols p{font-size:14px;margin:0}
+.house img{width:100%;aspect-ratio:.82;object-fit:cover}
+.founder{background:#fff;color:var(--ink);padding:14vh var(--pad);display:grid;grid-template-columns:.9fr 1.1fr;gap:6vw;align-items:center}
+.founder .polaroid{background:#fff;padding:14px 14px 44px;box-shadow:0 34px 60px rgba(0,0,0,.16);transform:rotate(-2deg)}
+.founder .polaroid img{width:100%;aspect-ratio:.9;object-fit:cover}
+.founder .polaroid figcaption{text-align:center;letter-spacing:.3em;font-size:10px;text-transform:uppercase;margin-top:16px;color:var(--muted)}
+.founder h2{font-family:SerifL,serif;font-weight:300;font-size:clamp(44px,5vw,76px);line-height:1.05}
+.founder p{line-height:1.75;color:var(--muted);margin:24px 0;max-width:540px}
+.sig{font-family:ScriptL,cursive;font-size:clamp(44px,5vw,72px);line-height:1}
+.founder .role{letter-spacing:.3em;font-size:10px;text-transform:uppercase;color:var(--muted);margin:8px 0 34px}
+.svc .head{display:flex;justify-content:space-between;align-items:end;gap:40px;margin-bottom:50px}
+.svc .head p{color:var(--muted);line-height:1.7;max-width:340px}
+.svc a.row{display:grid;grid-template-columns:70px 1fr auto auto;gap:26px;align-items:center;padding:30px 6px;border-top:1px solid var(--mist);transition:.4s}
+.svc a.row:last-child{border-bottom:1px solid var(--mist)}
+.svc a.row:hover{background:#fff;padding-left:22px}
+.svc .n{font-family:SerifL,serif;font-style:italic;color:var(--copper);font-size:24px}
+.svc .t{font-family:SerifL,serif;font-size:clamp(30px,3.6vw,52px)}
+.svc .d{color:var(--muted);font-size:14px}.svc .pr{color:var(--copper);white-space:nowrap}
+.looks{background:var(--ink);padding:14vh var(--pad)}
+.looks .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:54px}
+.looks figure{overflow:hidden}.looks img{width:100%;aspect-ratio:.78;object-fit:cover;transition:transform .8s var(--ease)}
+.looks figure:hover img{transform:scale(1.06)}
+.looks figcaption{padding:14px 2px;font-family:SerifL,serif;font-size:21px}
+.looks figcaption span{display:block;font-family:Inter;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--stone);margin-top:5px}
+.band{position:relative;padding:20vh var(--pad);text-align:center;overflow:clip}
+.band img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.45}
+.band h2{position:relative;font-family:SerifL,serif;font-weight:300;font-size:clamp(48px,7vw,110px);line-height:1.02}
+.band p{position:relative;margin:24px auto 34px;max-width:520px;line-height:1.7}
+.visit .acts{display:grid;grid-template-columns:repeat(4,1fr);gap:30px;margin-top:56px}
+.visit .act{border-top:1px solid var(--mist);padding-top:24px}
+.visit .act .n{font-family:SerifL,serif;font-style:italic;font-size:44px;color:var(--copper)}
+.visit .act h3{font-family:SerifL,serif;font-weight:300;font-size:28px;margin:12px 0}
+.visit .act p{color:var(--muted);line-height:1.65;font-size:14px}
+.reviews{background:#fff;color:var(--ink);padding:12vh var(--pad);text-align:center}
+.reviews blockquote{font-family:SerifL,serif;font-size:clamp(28px,3.6vw,48px);line-height:1.3;max-width:900px;margin:26px auto}
+.reviews .who{letter-spacing:.28em;font-size:11px;text-transform:uppercase;color:var(--muted)}
+footer{background:var(--ink);padding:12vh var(--pad) 44px}
+footer .big{font-family:SerifL,serif;font-size:clamp(56px,11vw,170px);line-height:.95;text-align:center}
+footer .cols{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;margin-top:70px;color:#ccc;line-height:1.9;font-size:14px}
+footer .legal{border-top:1px solid #333;margin-top:44px;padding-top:22px;display:flex;justify-content:space-between;color:var(--stone);font-size:12px;letter-spacing:.14em;text-transform:uppercase}
 @media(max-width:820px){
- :root{--pad:16px}
- nav{width:calc(100% - 32px)}
- .book{bottom:26px}
- .hero .ues{top:96px;font-size:26px}
- .hero .row{font-size:13px;top:46%}
- .hero h1{font-size:15.5vw;bottom:76px}
- .atelier{padding:70px var(--pad) 60px}
- .atelier h2{font-size:34px}.atelier .sub{font-size:23px}
- .atelier .pair{flex-direction:column;align-items:center}
- .atelier figure{width:100%;max-width:358px}.atelier figure .ph{height:440px}
- .atelier .close{font-size:22px;gap:14px}
- .split{grid-template-columns:1fr;min-height:0}
- .split .ph{height:62svh;order:-1}
- .split .panel{padding:56px 20px 64px}
- .split h3{font-size:34px}.split .thumb{margin-top:56px}
- .collage{grid-template-columns:1fr}
- .collage .sticky{height:auto;position:static;padding:70px 0 10px}
- .collage .sticky p{font-size:28px}.collage .word{font-size:34px}
- .collage .grid{gap:56px 16px;padding:40px 0 80px}
- .collage .grid figure:nth-child(even){margin-top:70px}
- .dither .w{font-size:32px}
- .cards{grid-template-columns:1fr}
- .brands .item b{font-size:34px}
- footer .top{grid-template-columns:1fr;padding-bottom:80px}
- footer .stmt{font-size:28px}
- footer .giant{height:52vw}
+ nav .links{display:none}nav .logo{font-size:18px}
+ .cover{padding-top:104px}.cover .name{font-size:16vw;white-space:normal}
+ .cover .portrait{width:78vw;top:21%}
+ .cover .left{bottom:16%;max-width:250px}.cover .left h2{font-size:30px}
+ .cover .right{display:none}.badge{width:82px;height:82px}
+ .house,.founder{grid-template-columns:1fr}.house .cols{grid-template-columns:1fr}
+ .svc a.row{grid-template-columns:44px 1fr auto}.svc .d{display:none}
+ .looks .grid{grid-template-columns:repeat(2,1fr)}
+ .visit .acts{grid-template-columns:1fr 1fr}
+ section.bone,.founder,.looks{padding-top:10vh;padding-bottom:10vh}
 }
-/* ===== Lumen Artspace UI (section 3 -> end), own code ===== */
-@font-face{font-family:SerifL;src:url(fonts/cormorant-garamond-300-normal.woff2) format('woff2');font-weight:300}
-@font-face{font-family:SerifL;src:url(fonts/cormorant-garamond-300-italic.woff2) format('woff2');font-weight:300;font-style:italic}
-@font-face{font-family:ScriptL;src:url(fonts/pinyon-script-400-normal.woff2) format('woff2')}
-.lumen{background:#020202;color:#fff;font-family:Inter,sans-serif;overflow:clip}
-.lumen .script{font-family:ScriptL,cursive;font-size:clamp(34px,4vw,58px);line-height:1}
-.lumen h2.serif{font-family:SerifL,serif;font-weight:300;line-height:.95}
-.lumen h2.serif em{font-style:italic}
-.lumen .circle-btn{display:inline-flex;align-items:center;gap:16px;color:#fff;font-size:15px}
-.lumen .circle-btn i{width:58px;height:58px;border:1px solid rgba(255,255,255,.25);border-radius:50%;display:grid;place-items:center;font-style:normal;transition:.45s cubic-bezier(.625,.05,0,1)}
-.lumen .circle-btn:hover i{background:#c9b46d;color:#020202;transform:rotate(45deg)}
-.l-journey{position:relative;padding:16vh 48px;min-height:100vh}
-.l-journey h2{font-size:clamp(48px,6.1vw,88px);margin-left:16%}
-.l-journey p{font-weight:300;font-size:17px;line-height:1.55;max-width:430px;margin:56px 0 44px 34%}
-.l-journey .cb{margin-left:34%}
-.l-journey .side{position:absolute;object-fit:cover}
-.l-journey .side.a{right:48px;top:24%;width:21vw;aspect-ratio:1}
-.l-journey .side.b{left:48px;bottom:6%;width:10vw;aspect-ratio:.55}
-.l-impress{position:relative;height:230vh}
-.l-impress .pin{position:sticky;top:0;height:100vh;display:grid;place-items:center;overflow:hidden}
-.l-impress .grid{position:absolute;inset:4vh 48px;display:grid;grid-template-columns:repeat(4,1fr);grid-template-rows:repeat(3,1fr);gap:14px}
-.l-impress .grid img{width:100%;height:100%;object-fit:cover;will-change:transform,opacity}
-.l-impress .ttl{z-index:5;position:relative;z-index:2;text-align:center;pointer-events:none}
-.l-impress h2{font-size:clamp(56px,12vw,173px)}
-.l-impress .mark{margin-top:26px;letter-spacing:.5em;font-size:13px}
-.l-timeless{position:relative;padding:22vh 48px 16vh;text-align:center}
-.l-timeless .bgimg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.32;filter:grayscale(.6) brightness(.7)}
-.l-timeless h2{position:relative;font-size:clamp(52px,10.5vw,152px);text-transform:uppercase;letter-spacing:.01em}
-.l-timeless p{position:relative;font-family:SerifL,serif;font-size:clamp(22px,2.2vw,32px);max-width:760px;margin:36px auto 0;line-height:1.3}
-.l-coll{padding:12vh 0 0;text-align:center;background:linear-gradient(#020202 0 18%,#14181d 18% 82%,#8f8578 82% 100%)}
-.l-coll .lbl{font-size:15px;margin-bottom:8px}
-.l-coll h2{font-size:clamp(36px,3.4vw,48px);margin-top:9vh}
-.l-coll .frame{width:min(430px,78vw);aspect-ratio:1;object-fit:cover;margin:6vh auto 0;border:10px solid #23272c;box-shadow:0 40px 80px rgba(0,0,0,.55);transition:opacity .5s}
-.l-coll .row{display:flex;justify-content:space-between;align-items:center;padding:34px 48px 54px}
-.l-coll .arrows{display:flex;gap:14px}
-.l-coll .arrows button{width:46px;height:46px;border-radius:50%;border:1px solid rgba(255,255,255,.4);background:none;color:#fff;cursor:pointer;font-size:17px;transition:.4s}
-.l-coll .arrows button:hover{background:#c9b46d;color:#020202}
-.l-coll .price{font-family:SerifL,serif;font-size:26px;color:#c9b46d;margin-top:14px}
-.l-ghost{position:relative;padding:18vh 48px 0;text-align:center;overflow:hidden}
-.l-ghost .big{font-family:SerifL,serif;font-size:clamp(80px,13vw,190px);line-height:.92;color:#1e1e1e;text-transform:uppercase}
-.l-ghost .mark{letter-spacing:.5em;font-size:13px;margin:10px 0}
-.l-ghost .since{font-weight:300;font-size:15px;color:#ccc}
-.l-ghost .year{font-family:SerifL,serif;font-size:clamp(200px,42vw,620px);line-height:.8;color:#1e1e1e;transform-origin:50% 0;white-space:nowrap}
-.l-mission{position:relative;padding:24vh 48px;text-align:center}
-.l-mission .bgimg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.5}
-.l-mission p{position:relative;font-family:SerifL,serif;font-size:clamp(26px,2.4vw,34px);line-height:1.35;max-width:900px;margin:0 auto}
-.l-reflect{padding:14vh 0 10vh;overflow:hidden}
-.l-reflect h2{font-size:clamp(54px,13vw,188px);text-align:center;white-space:nowrap}
-.l-reflect .mq{display:flex;gap:70px;width:max-content;margin-top:9vh;animation:lmarq 46s linear infinite}
-.l-reflect .mq:hover{animation-play-state:paused}
-@keyframes lmarq{to{transform:translateX(-50%)}}
-.l-reflect .item{width:300px;flex:none}
-.l-reflect .item:nth-child(even){margin-top:70px}
-.l-reflect .item img{width:100%;aspect-ratio:1;object-fit:cover}
-.l-reflect .item h3{font-family:SerifL,serif;font-weight:300;font-size:30px;margin:18px 0 6px}
-.l-reflect .item p{font-weight:300;font-size:14px;color:#ccc;line-height:1.6}
-.l-cta{padding:6vh 48px 12vh}
-.l-cta a{display:grid;place-items:center;height:180px;border:1px solid rgba(255,255,255,.25);border-radius:999px;font-size:clamp(30px,3.4vw,48px);font-weight:300;color:#efeeec;transition:.55s cubic-bezier(.625,.05,0,1)}
-.l-cta a:hover{background:#c9b46d;color:#020202;border-color:#c9b46d}
-.l-footer{padding:6vh 48px 34px}
-.l-footer .cols{display:flex;justify-content:space-between;align-items:flex-end;gap:40px}
-.l-footer .links{display:flex;flex-direction:column;gap:44px;font-size:16px}
-.l-footer .links a{color:#fff}
-.l-footer .links span{color:#ccc;font-weight:300;font-size:14px;line-height:1.7}
-.l-footer .giant{font-family:SerifL,serif;font-size:clamp(64px,12.5vw,182px);line-height:.92;text-transform:uppercase;text-align:right}
-.l-footer .legal{display:flex;justify-content:space-between;gap:20px;border-top:1px solid rgba(255,255,255,.18);margin-top:64px;padding-top:22px;font-size:14px;font-weight:300;color:#ccc}
-.l-footer .legal b{font-weight:400;color:#fff;text-transform:uppercase}
-@media(max-width:820px){
- .l-journey{padding:12vh 20px}.l-journey h2{margin-left:0}.l-journey p,.l-journey .cb{margin-left:0}
- .l-journey .side.a{width:34vw;right:20px;top:6%}.l-journey .side.b{display:none}
- .l-impress .grid{inset:10vh 16px;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(4,1fr);gap:8px}
- .l-timeless,.l-mission{padding-left:20px;padding-right:20px}
- .l-coll .row{padding:26px 20px 44px}.l-cta{padding:4vh 16px 9vh}.l-cta a{height:110px}
- .l-footer{padding:5vh 20px 28px}.l-footer .cols{flex-direction:column;align-items:flex-start}
- .l-footer .giant{text-align:left}.l-footer .legal{flex-wrap:wrap}
- .l-reflect .item{width:210px}
-}
+</style></head><body>
+<nav><div class="links"><a href="treatments.html">Treatments</a><a href="#house">The House</a><a href="#looks">Results</a><a href="#visit">Visit</a></div>
+<a class="logo" href="#">IC MED SPA</a>
+<a class="reserve" href="https://www.joinblvd.com/b/icmedspa/widget#/cart" target="_blank" rel="noopener">Reserve</a></nav>
+<a class="badge" href="https://www.joinblvd.com/b/icmedspa/widget#/cart" target="_blank" rel="noopener">Book · Consult · IC ·</a>
 
-.l-hero{position:relative;min-height:100svh;background:#020202;color:#fff;overflow:clip;padding:120px 48px 0;font-family:Inter,sans-serif}
-.l-hero .bg{position:absolute;inset:0;opacity:.28}
-.l-hero .bg img{width:100%;height:100%;object-fit:cover;filter:brightness(.55) saturate(.7)}
-.l-hero .stage{position:relative;display:grid;grid-template-columns:1fr auto 1fr;align-items:start;gap:24px}
-.l-hero .left p{font-weight:300;font-size:16px;line-height:1.55;max-width:300px;margin:70px 0 34px}
-.l-hero .center{width:min(560px,38vw);aspect-ratio:1;object-fit:cover}
-.l-hero .grey{filter:grayscale(1);object-fit:cover;height:auto}.l-hero .center{height:auto}.l-hero .left{position:relative;z-index:3}
-.l-hero .right{position:relative;height:100%}
-.l-hero .right .g1{width:150px;aspect-ratio:1;position:absolute;left:12%;top:16%}
-.l-hero .right .g2{width:200px;aspect-ratio:1;position:absolute;left:34%;top:42%}
-.l-hero .right .scroll{position:absolute;right:0;bottom:6%;font-size:15px}
-.l-hero .g3{position:absolute;left:48px;bottom:17%;width:190px;aspect-ratio:1.15;z-index:1}
-.l-hero h1{position:relative;z-index:2;font-family:SerifL,serif;font-weight:300;font-size:clamp(64px,13.8vw,210px);line-height:.82;white-space:nowrap;text-align:center;margin-top:2vh;transform:translateY(12%)}
-.l-hero h1 em{font-style:italic}
-@media(max-width:820px){
- .l-hero{padding:96px 20px 0}
- .l-hero .stage{grid-template-columns:1fr}
- .l-hero .left p{margin:10px 0 22px}
- .l-hero .center{width:100%}
- .l-hero .right,.l-hero .g3{display:none}
- .l-hero h1{font-size:11.5vw}
-}
-
-/* ===== Lumen exactness pass (video compare) ===== */
-#loader{background:#020202;padding:0;align-items:center;justify-content:center;text-align:center}
-#loader .half{position:absolute;top:0;width:50.5%;height:100%;background:#020202;transition:transform 1.1s cubic-bezier(.625,.05,0,1)}
-#loader .half.l{left:0}#loader .half.r{right:0}
-#loader.done{transform:none;border-radius:0;background:transparent;pointer-events:none}
-#loader.done .half.l{transform:translateX(-100%)}#loader.done .half.r{transform:translateX(100%)}
-#loader .inner{position:relative;z-index:2;transition:opacity .4s}
-#loader.done .inner{opacity:0}
-#loader .script{font-family:ScriptL,cursive;font-size:clamp(30px,3.4vw,50px);color:#fff}
-#loader .caps{font-family:SerifL,serif;font-weight:300;font-size:clamp(44px,7.4vw,108px);line-height:.95;text-transform:uppercase;color:#fff}
-#loader .bar2{width:min(520px,70vw);margin:44px auto 0;background:rgba(255,255,255,.18)}
-#loader .bar2 i{background:#fff}
-#loader .pct{color:#ccc}
-#loader .enter{margin-top:22px;border:1px solid rgba(255,255,255,.4);background:none;color:#fff;border-radius:999px;padding:10px 26px;font-size:14px;cursor:pointer;opacity:0;pointer-events:none;transition:.45s}
-#loader .enter.ready{opacity:1;pointer-events:auto}
-#loader .enter:hover{background:#c9b46d;color:#020202;border-color:#c9b46d}
-#loader .clouds{position:absolute;left:0;right:0;bottom:0;width:100%;height:34vh;opacity:.5;z-index:1;pointer-events:none;transition:opacity .4s}
-#loader.done .clouds{opacity:0}
-#nav{top:0;left:0;right:0;width:auto;background:none;border:none;display:flex;align-items:center}
-#nav .bar{background:none;border:none;color:#fff;padding:22px 48px;justify-content:flex-start;gap:44px}
-#nav .logo{font-family:Inter;font-size:14px;font-weight:400;letter-spacing:.06em;text-transform:uppercase}
-#nav .burger{display:none}
-#nav .menu{position:static;display:flex;gap:44px;background:none;border:none;padding:0;max-height:none;overflow:visible}
-#nav .menu a{font-size:14px;text-transform:uppercase;letter-spacing:.06em;color:#fff;padding:0}
-#nav .menu a span,#nav .menu p{display:none}
-.book{background:none;border:1px solid rgba(255,255,255,.45);border-radius:999px;color:#fff;font-weight:400;padding:11px 24px;top:16px;right:48px;bottom:auto;text-transform:uppercase;font-size:13px;letter-spacing:.06em}
-.book:hover{background:#c9b46d;color:#020202;border-color:#c9b46d}
-.l-hero .bg{opacity:.16}
-.l-hero .bg img{filter:grayscale(.8) brightness(.6)}
-.l-hero .grey{transition:filter .5s}
-.l-hero .grey:hover{filter:grayscale(0)}
-.l-hero .center{width:min(500px,34vw)}
-.estimator{background:#020202}
-.estimator h2{font-family:SerifL,serif;font-weight:300;text-transform:none;font-size:clamp(40px,4.6vw,66px)}
-.estimator h2 em{font-family:SerifL,serif;color:#c9b46d}
-.estimator .kicker{color:#c9b46d}
-.pill.on{background:#c9b46d;border-color:#c9b46d}
-.pill:hover{border-color:#c9b46d;color:#c9b46d}
-.est-out{border-color:rgba(201,180,109,.6)}
-.est-out .price2{color:#c9b46d;font-family:SerifL,serif}
-.est-out a{background:#c9b46d}
-#stickyEst{background:#020202;color:#fff;border-color:rgba(201,180,109,.5)}
-#stickyEst b{color:#c9b46d}
-#progress{background:#c9b46d}
-.l-journey .wide{display:block;width:min(760px,72vw);aspect-ratio:1.9;object-fit:cover;margin:12vh auto 0}
-.l-coll{position:relative}
-.l-coll .row{position:absolute;left:0;right:0;bottom:0}
-.l-coll .frame{width:min(400px,74vw)}
-.l-cta a{background:linear-gradient(#c9b46d,#c9b46d) center/0% 100% no-repeat;transition:background-size .55s cubic-bezier(.625,.05,0,1),color .4s}
-.l-cta a:hover{background-size:100% 100%;color:#020202}
-@media(max-width:820px){#nav .bar{padding:18px 20px;gap:20px}#nav .menu{gap:20px}.book{right:20px;top:12px;padding:9px 16px}#nav .menu a:nth-child(3){display:none}}
-
-.l-impress .grid{z-index:1;perspective:1312px}.l-impress .grid img{transform-style:preserve-3d}.l-impress .ttl{position:relative;z-index:5;pointer-events:none}
-.l-coll .layer{transition:transform 1s cubic-bezier(.625,.05,0,1),opacity 1s}
-.l-ghost .year{transform-origin:50% 55%}
-.l-journey .side{will-change:transform}
-/* ===== DD motion system ===== */
-:root{--ease:cubic-bezier(.16,1,.3,1);--mono:ui-monospace,'SF Mono',Menlo,Consolas,monospace}
-#loader{position:fixed;inset:0;z-index:200;background:#0e2418;color:#fff;display:flex;flex-direction:column;justify-content:center;padding:0 var(--pad);transition:transform .9s cubic-bezier(.65,0,.35,1),border-radius .9s}
-#loader.done{transform:translateY(-100%);border-radius:0 0 40px 40px}
-#loader .kick{font-family:var(--mono);font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--lime)}
-#loader .big{font-size:13vw;line-height:1;text-transform:uppercase;white-space:nowrap}
-#loader .big b{font-weight:600}#loader .big span{font-weight:400;color:var(--lime)}
-#loader .bar2{height:2px;background:rgba(255,255,255,.18);margin-top:28px}
-#loader .bar2 i{display:block;height:100%;width:0;background:var(--lime)}
-#loader .pct{font-family:var(--mono);font-size:13px;margin-top:12px;color:var(--pale)}
-#progress{position:fixed;top:0;left:0;height:3px;background:var(--lime);z-index:120;width:0}
-.kicker{font-family:var(--mono);font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--deep);display:block;margin-bottom:18px}
-.dark .kicker,.collage .kicker{color:var(--lime)}
-.mask{overflow:hidden;display:block}
-.mask>span{display:block;transform:translateY(110%);transition:transform .9s var(--ease)}
-.in .mask>span,.mask.in>span{transform:none}
-.hero h1 .ch{display:inline-block;transform:translateY(60%);opacity:0;transition:transform 1s var(--ease),opacity .8s}
-body.loaded .hero h1 .ch{transform:none;opacity:1}
-.hero .bg{transform:scale(1.12);filter:blur(14px);transition:filter 1.4s var(--ease)}
-body.loaded .hero .bg{filter:blur(0)}
-.hero .row,.hero .ues{opacity:0;transform:translateY(24px);transition:opacity .8s .5s,transform .8s .5s var(--ease)}
-body.loaded .hero .row,body.loaded .hero .ues{opacity:1;transform:none}
-.clip{clip-path:inset(0 0 100% 0);transition:clip-path 1.1s var(--ease)}
-.clip.in{clip-path:inset(0 0 0 0)}
-.rv-l{opacity:0;transform:translateX(-56px);transition:opacity .8s,transform .8s var(--ease)}
-.rv-r{opacity:0;transform:translateX(56px);transition:opacity .8s,transform .8s var(--ease)}
-.rv-l.in,.rv-r.in{opacity:1;transform:none}
-.card{transition:transform .5s var(--ease)}
-.card:hover{transform:translateY(-8px)}
-#cursor{position:fixed;z-index:150;width:10px;height:10px;border-radius:50%;background:var(--lime);pointer-events:none;transform:translate(-50%,-50%);transition:width .3s,height .3s,background .3s;display:flex;align-items:center;justify-content:center;font-family:var(--mono);font-size:11px;letter-spacing:.08em;color:#0e2418;text-transform:uppercase}
-#cursor.big{width:78px;height:78px}
-@media(pointer:coarse){#cursor{display:none}}
-/* estimator */
-.estimator{overflow:hidden;background:#0e2418;color:#fff;padding:100px var(--pad)}
-.estimator h2{font-size:48px;font-weight:500;text-transform:uppercase;line-height:1.25;max-width:900px}
-.estimator h2 em{font-family:Inter;font-weight:300;font-style:italic;text-transform:none;color:var(--lime)}
-.est-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:60px;margin-top:56px;align-items:start}
-.est-label{font-family:var(--mono);font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--pale);margin:26px 0 12px}
-.pills{display:flex;flex-wrap:wrap;gap:10px}
-.pill{border:1px solid rgba(255,255,255,.35);background:none;color:#fff;font-family:Clash;font-size:15px;font-weight:500;padding:11px 18px;cursor:pointer;text-transform:uppercase;transition:.3s}
-.pill:hover{border-color:var(--lime);color:var(--lime)}
-.pill.on{background:var(--lime);color:#0e2418;border-color:var(--lime)}
-.est-out{border:1px dashed rgba(195,231,148,.6);padding:34px}
-.est-out .t{font-size:26px;font-weight:500;text-transform:uppercase}
-.est-out .price2{font-size:64px;font-weight:500;color:var(--lime);line-height:1.1;margin:10px 0}
-.est-out .meta{font-family:var(--mono);font-size:13px;color:var(--pale);line-height:1.8}
-.est-out a{display:inline-block;margin-top:24px;background:var(--lime);color:#0e2418;font-weight:600;text-transform:uppercase;font-size:14px;padding:14px 24px}
-#stickyEst{position:fixed;left:var(--pad);bottom:26px;z-index:60;background:#fff;border:1px solid #d8d8c8;padding:11px 18px;font-family:var(--mono);font-size:13px;transform:translateY(140%);transition:transform .5s var(--ease);box-shadow:0 12px 34px rgba(0,0,0,.14)}
-#stickyEst.show{transform:none}
-#stickyEst b{color:var(--deep)}
-/* faq */
-.faq{background:var(--cream);padding:100px var(--pad)}
-.faq h2{font-size:48px;font-weight:500;text-transform:uppercase;margin-bottom:44px}
-.faq details{border-top:1px dashed var(--meta);padding:24px 0}
-.faq summary{font-size:22px;font-weight:500;text-transform:uppercase;cursor:pointer;list-style:none;display:flex;justify-content:space-between}
-.faq summary::-webkit-details-marker{display:none}
-.faq summary::after{content:'+';color:var(--deep);transition:transform .35s}
-.faq details[open] summary::after{transform:rotate(45deg)}
-.faq details p{font-family:Inter;font-weight:300;font-size:17px;line-height:1.65;max-width:760px;margin-top:14px;color:#2c2c24}
-.status{font-family:var(--mono);font-size:12px;letter-spacing:.1em;text-transform:uppercase}
-.status i{display:inline-block;width:8px;height:8px;border-radius:50%;background:#2e9e4f;margin-right:7px}
-.status.closed i{background:#c0392b}
-.dither .w{will-change:transform,opacity}
-footer .giant h2{will-change:transform}
-@media(max-width:820px){.estimator h2,.faq h2{font-size:32px}.est-grid{grid-template-columns:1fr;gap:34px}.est-out .price2{font-size:48px}#stickyEst{left:16px;bottom:86px;font-size:12px;max-width:calc(100% - 32px)}}
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv,.rv-l,.rv-r{opacity:1;transform:none}.clip{clip-path:none}.mask>span{transform:none}#loader{display:none}}
-/* ===== mobile fit + motion pass ===== */
-.hero{overflow:clip}
-.marquee{overflow:clip}
-.est-out{max-width:100%;box-sizing:border-box}
-@media(max-width:820px){
- #nav .menu{display:none}
- .estimator{padding:70px 20px}
- .est-out{padding:24px 20px}
- .l-hero h1{font-size:12.5vw}
- .l-journey h2{font-size:11vw}
- .l-impress .ttl h2{font-size:13vw}
- .l-coll h2{font-size:9vw}
- .l-reflect h2{font-size:11vw}
- .l-ghost .big{font-size:16vw}
- #nav .menu a{font-size:12px}
- .book{font-size:11px}
-}
-.rv,.rv-l,.rv-r,.clip{will-change:transform,opacity}
-@media(prefers-reduced-motion:reduce){.rv,.rv-l,.rv-r{transition:none}}
-@media(max-width:820px){
- #stickyEst{display:none!important}
- .l-hero{min-height:auto;padding-bottom:40px}
- .l-hero .stage{display:block}
- .l-hero .center{width:80vw;display:block;margin:36px auto 0}
- .l-hero h1{font-size:11vw;margin-top:44px;transform:none!important;white-space:nowrap;position:relative;z-index:3}
- .l-journey .side.a{position:static;width:100%;aspect-ratio:1.4;margin-top:40px}
- .l-journey .wide{width:100%}
- .l-coll .frame{width:84vw}
- .l-impress .grid{grid-template-columns:repeat(3,1fr)}
-}
-</style></head>
-<body>
-<div id="loader"><div class="half l"></div><div class="half r"></div><svg class="clouds" viewBox="0 0 1440 320" preserveAspectRatio="none" fill="none" stroke="#8a8a8a" stroke-width="1.2"><path d="M-20 300 Q120 210 260 250 Q340 170 470 220 Q580 150 720 215 Q850 140 980 210 Q1110 150 1240 220 Q1360 180 1460 240"/><path d="M-20 320 Q160 250 320 285 Q480 225 640 280 Q820 220 980 282 Q1160 230 1460 290" opacity=".6"/><path d="M80 268 q40-34 84-12 q30-30 70-8 M980 240 q44-36 90-12 q32-30 72-8 M520 252 q40-32 82-10" opacity=".7"/></svg><div class="inner"><div class="script">IC Med Spa</div><div class="caps">Elegance<br>In Beauty</div><div class="bar2"><i id="loadBar"></i></div><div class="pct"><span id="loadPct">0</span>%</div><button class="enter" id="loadEnter">Visit Treatments</button></div></div>
-<div id="progress"></div><div id="cursor"></div>
-<nav id="nav">
- <div class="bar" id="burger"><span class="logo">IC MED SPA</span><span class="burger"><i></i><i></i></span></div>
- <div class="menu">
-  <a href="treatments.html">Treatments <span>·</span></a>
-  <a href="#locations">Locations <span>·</span></a>
-  <a href="#contact">Contact <span>·</span></a>
-  <p>Now open on the Upper East Side</p>
- </div>
-</nav>
-<a class="book" href="https://www.joinblvd.com/b/icmedspa/widget#/cart" target="_blank" rel="noopener">Book now +</a>
-
-<header class="hero" id="top">
- <div class="bg" data-parallax="0.12"><img src="assets/hero.webp" alt="IC Med Spa — luminous natural beauty"></div>
- <div class="ues rv">Upper<br>East Side</div>
- <div class="row"><span>Injectables</span><span>Liquid BBL</span><span>Laser &amp; IV</span></div>
- <h1>IC MED SPA</h1>
-</header>
-<div class="marquee"><div class="track" id="mq"></div></div>
-
-<section class="atelier">
- <h2 class="rv">IC Med Spa is a modern atelier</h2>
- <p class="sub rv">offering results people love to wear,</p>
- <div class="pair">
-  <figure class="rv"><div class="ph"><img src="assets/bbl.jpg" alt="Liquid BBL contour"></div>
-   <figcaption>Liquid BBL<span>natural volume, no surgery</span></figcaption></figure>
-  <figure class="rv"><div class="ph"><img src="assets/mask.jpg" alt="Signature facial treatment"></div>
-   <figcaption>Signature Skin<span>fresh, radiant, uplifting</span></figcaption></figure>
- </div>
- <div class="close rv"><span>natural results for</span><i></i><span>and live with.</span></div>
-</section>
-
-<section class="estimator dark" id="estimator">
- <span class="kicker rv">01 — Prices in the open</span>
- <h2 class="rv">Build your visit. <em> See the price before you book.</em></h2>
- <div class="est-grid">
-  <div>
-   <p class="est-label">Treatment</p>
-   <div class="pills" id="estTreat"></div>
-   <p class="est-label">Location</p>
-   <div class="pills" id="estLoc"></div>
-  </div>
-  <div class="est-out rv">
-   <p class="t" id="estName">Liquid BBL</p>
-   <p class="price2" id="estPrice">$2,800</p>
-   <p class="meta" id="estMeta"></p>
-   <a href="https://www.joinblvd.com/b/icmedspa/widget#/cart" target="_blank" rel="noopener">Book this visit +</a>
-  </div>
- </div>
-</section>
-<div id="stickyEst">Your visit: <b id="stickyTxt">Liquid BBL · Manhattan · $2,800</b></div>
-
-<header class="hero lumen l-hero" id="section3">
- <div class="bg"><img src="assets/hero.webp" alt=""></div>
- <div class="stage">
-  <div class="left">
-   <p>Natural-looking Botox, filler and Liquid BBL in the heart of the Upper East Side — results that still look like you, just fresher.</p>
-   <a class="circle-btn" href="#collection"><i>↗</i> Visit Treatments</a>
-  </div>
-  <img class="center" src="assets/inna-clinic.jpg" alt="Inna Chornokan, RN at IC Med Spa Upper East Side">
-  <div class="right">
-   <img class="grey g1" src="assets/mask.jpg" alt="">
-   <img class="grey g2" src="assets/device.jpg" alt="">
-   <span class="scroll">Scroll ↓</span>
-  </div>
- </div>
- <img class="grey g3" src="assets/facial.jpg" alt="">
- <h1>Elegance <em>In Beauty</em></h1>
+<header class="cover">
+ <h1 class="name">IC <span class="out">MED</span> SPA</h1>
+ <img class="portrait" src="assets/hero.webp" alt="Natural beauty at IC Med Spa Upper East Side">
+ <div class="left rv"><div class="kick">N° 01 · The Upper East Side Issue</div>
+  <h2>Beauty that <em>commands</em> the room</h2>
+  <p>Inside: natural Botox, the Liquid BBL edit, skin renewal and rituals — with real prices.</p></div>
+ <div class="right rv"><div class="no">01</div><p>A med spa for<br>the photographed</p>
+  <a class="btn" href="treatments.html">Book your visit →</a></div>
 </header>
 
-<div class="lumen" id="treatments">
-<section class="l-journey">
- <img class="side a rv-r" src="assets/inject.jpg" alt="Injectable treatment at IC Med Spa">
- <img class="side b rv-l" src="assets/laser.jpg" alt="Laser treatment at IC Med Spa">
- <h2 class="serif rv">A <em>(Journey)</em><br>Through <em>Beauty</em></h2>
- <p class="rv">New to med spa treatments? Start here. Inna Chornokan, RN explains every option in plain words, shows real prices first, and builds a plan around your face, body and budget — no pressure, no overdone look.</p>
- <a class="circle-btn cb rv" href="#collection"><i>↗</i> Our Treatments</a>
- <img class="wide clip" src="assets/device.jpg" alt="Advanced treatment technology at IC Med Spa">
+<div class="strip"><span>Upper East Side · Brooklyn · Staten Island · Natural results · Honest prices · </span><span>Upper East Side · Brooklyn · Staten Island · Natural results · Honest prices · </span></div>
+
+<section class="bone house" id="house">
+ <div><div class="kick rv">The House</div>
+  <h2 class="rv">Consult first.<br><em>Glow</em> second.</h2>
+  <p class="rv">IC Med Spa is a calm, private house for injectables, contour and skin — now open at 14 E 60th Street, Manhattan, with Brooklyn and Staten Island homes too. Every plan starts with a conversation, never a syringe.</p>
+  <div class="cols">
+   <div class="rv"><h3>Consult first</h3><p>We map your face and goals before recommending anything.</p></div>
+   <div class="rv"><h3>One guest at a time</h3><p>Private rooms, unhurried appointments, honest timelines.</p></div>
+   <div class="rv"><h3>Made to last</h3><p>Natural dosing and aftercare that protects your result.</p></div>
+  </div></div>
+ <img class="rv" src="assets/inna-clinic.jpg" alt="Inside IC Med Spa Upper East Side">
 </section>
 
-<section class="l-impress" id="impressions">
- <div class="pin">
-  <div class="grid" id="lGrid"></div>
-  <div class="ttl">
-   <div class="script">IC Med Spa</div>
-   <h2 class="serif">Impressions<br><em>Of</em> Beauty</h2>
-   <div class="mark">I ◇ C</div>
-  </div>
+<section class="founder">
+ <figure class="polaroid rv"><img src="assets/inna.jpg" alt="Inna Chornokan, RN"><figcaption>The founder · behind every result</figcaption></figure>
+ <div><div class="kick rv">The Founder</div>
+  <h2 class="rv">The woman behind <em>the needle.</em></h2>
+  <p class="rv">Inna Chornokan, RN built IC Med Spa on one rule: you should look like yourself on your best day — never like someone else. She personally plans Liquid BBL and injectable treatments across all three locations.</p>
+  <div class="sig rv">Inna Chornokan</div><div class="role">Founder &amp; Injector, RN BSN</div>
+  <a class="btn rv" href="https://www.joinblvd.com/b/icmedspa/widget#/cart" target="_blank" rel="noopener" style="background:var(--ink);color:#fff">Book with Inna →</a>
+  <a class="btn rv" href="treatments.html">Read the books</a></div>
+</section>
+
+<section class="bone svc" id="treatments">
+ <div class="head"><h2 class="rv">The <em>Treatments</em></h2>
+ <p class="rv">Six disciplines. One standard. Open each treatment book to see the work, the rules and the price.</p></div>
+ <a class="row rv" href="treatments.html"><span class="n">01</span><span class="t">Injectables</span><span class="d">Botox &amp; filler, never overdone</span><span class="pr">from $150</span></a>
+ <a class="row rv" href="treatments.html"><span class="n">02</span><span class="t">Liquid BBL</span><span class="d">Volume without surgery</span><span class="pr">from $2,800</span></a>
+ <a class="row rv" href="treatments.html"><span class="n">03</span><span class="t">Skin &amp; Laser</span><span class="d">Morpheus8, laser, peels</span><span class="pr">from $35</span></a>
+ <a class="row rv" href="treatments.html"><span class="n">04</span><span class="t">Facials</span><span class="d">The one-hour reset</span><span class="pr">$130–200</span></a>
+ <a class="row rv" href="treatments.html"><span class="n">05</span><span class="t">Head Spa</span><span class="d">Scalp, hair, deep calm</span><span class="pr">$120–380</span></a>
+ <a class="row rv" href="treatments.html"><span class="n">06</span><span class="t">IV &amp; Wellness</span><span class="d">Feel it the same day</span><span class="pr">$150–250</span></a>
+</section>
+
+<section class="looks" id="looks">
+ <div class="kick rv">The Results</div><h2 class="serif rv">Natural, <em>unfiltered.</em></h2>
+ <div class="grid">
+  <figure class="rv"><img src="assets/bbl.jpg" alt="Liquid BBL contour"><figcaption>Liquid BBL<span>Contour</span></figcaption></figure>
+  <figure class="rv"><img src="assets/inject.jpg" alt="Injectable treatment"><figcaption>Injectables<span>Face</span></figcaption></figure>
+  <figure class="rv"><img src="assets/facial.jpg" alt="Signature facial"><figcaption>Signature Facial<span>Skin</span></figcaption></figure>
+  <figure class="rv"><img src="assets/headspa.jpg" alt="Head spa ritual"><figcaption>Head Spa<span>Ritual</span></figcaption></figure>
  </div>
 </section>
 
-<section class="l-timeless">
- <img class="bgimg" src="assets/inna-clinic.jpg" alt="">
- <h2 class="serif rv">Timeless<br>Beauty</h2>
- <p class="rv">From a first Botox visit to a full Liquid BBL contour, every treatment is chosen for one goal: natural, balanced, never-overdone results.</p>
+<section class="band"><img src="assets/device.jpg" alt="">
+ <h2 class="rv">Length, lift, <em>light.</em></h2>
+ <p class="rv">From a first Botox visit to a full contour plan — one house, three New York addresses, the same honest standard.</p>
+ <a class="btn rv" href="https://www.joinblvd.com/b/icmedspa/widget#/cart" target="_blank" rel="noopener">Reserve your chair →</a>
 </section>
 
-<section class="l-coll" id="collection">
- <p class="lbl">Our Collection</p><p>↓</p>
- <div class="layer" id="collLayer"><h2 class="serif" id="collName">Liquid BBL</h2>
- <p class="price" id="collPrice">from $2,800</p>
- <div style="margin-top:26px"><a class="circle-btn" href="https://www.joinblvd.com/b/icmedspa/widget#/cart" target="_blank" rel="noopener"><i>↗</i> Book Treatment</a></div>
- <img class="frame" id="collImg" src="assets/bbl.jpg" alt="Liquid BBL at IC Med Spa"></div>
- <div class="row">
-  <div class="arrows"><button id="collPrev" aria-label="Previous treatment">←</button><button id="collNext" aria-label="Next treatment">→</button></div>
-  <a class="circle-btn" href="https://www.joinblvd.com/b/icmedspa/widget#/cart" target="_blank" rel="noopener">Book Visit</a>
+<section class="bone visit" id="visit">
+ <div class="kick rv">Your Visit</div><h2 class="rv">Four acts, <em>no rush.</em></h2>
+ <div class="acts">
+  <div class="act rv"><div class="n">01</div><h3>The consultation</h3><p>Goals, photos, medical history — and a written plan with prices.</p></div>
+  <div class="act rv"><div class="n">02</div><h3>The preparation</h3><p>Numbing, cleansing and comfort, matched to your treatment.</p></div>
+  <div class="act rv"><div class="n">03</div><h3>The artistry</h3><p>Precise, gentle technique by Inna and her team.</p></div>
+  <div class="act rv"><div class="n">04</div><h3>The finish</h3><p>Aftercare in plain words and a check-in before you leave.</p></div>
  </div>
 </section>
 
-<section class="l-ghost">
- <div class="big rv">IC Med<br>Spa</div>
- <div class="mark">I ◇ C</div>
- <p class="since">Upper East Side since</p>
- <div class="year" id="lYear">©2026</div>
+<section class="reviews">
+ <div class="kick rv">Guests</div>
+ <blockquote class="rv">“I still look like me — just rested, lifted, and like I finally sleep eight hours.”</blockquote>
+ <div class="who rv">Upper East Side guest · Injectables</div>
 </section>
 
-<section class="l-mission">
- <img class="bgimg" src="assets/device.jpg" alt="">
- <p class="rv">Our promise is simple: honest advice, clear prices, and natural results — at our Upper East Side, Brooklyn and Staten Island locations.</p>
-</section>
-
-<section class="l-reflect" id="locations">
- <h2 class="serif rv">Reflection <em>Of</em> Beauty</h2>
- <div class="mq" id="lMq"></div>
-</section>
-
-<section class="l-cta">
- <a href="https://www.joinblvd.com/b/icmedspa/widget#/cart" target="_blank" rel="noopener">Book Your Visit</a>
-</section>
-
-<footer class="l-footer" id="contact">
+<footer>
+ <div class="big">IC <em class="serif">Med Spa</em></div>
  <div class="cols">
-  <div class="links">
-   <a href="#treatments">Treatments</a>
-   <a href="#collection">Collection</a>
-   <a href="#locations">Locations</a>
-   <span>Manhattan · 14 E 60th St, Suite 900<br>Brooklyn · 1414 Sheepshead Bay Rd<br>Staten Island · 3930 Richmond Ave<br>+1 929 559 1398</span>
-  </div>
-  <div class="giant">IC Med<br>Spa</div>
+  <div>Manhattan<br>14 E 60th St Suite 900<br>New York, NY 10022<br>Sun–Fri 9–8</div>
+  <div>Brooklyn<br>1414 Sheepshead Bay Rd Suite 105<br>Brooklyn, NY 11235</div>
+  <div>Staten Island<br>3930 Richmond Ave<br>Staten Island, NY 10312</div>
+  <div>Book<br><a href="tel:+19295591398">+1 929-559-1398</a><br><a href="mailto:innachornokan.med@gmail.com">innachornokan.med@gmail.com</a><br><a href="treatments.html">Treatment books</a></div>
  </div>
- <div class="legal"><span>©26 IC Med Spa – All rights reserved</span><b>The essence of natural beauty</b><span>Upper East Side · New York</span></div>
+ <div class="legal"><span>© 2026 IC Med Spa</span><span>Natural · Honest · New York</span></div>
 </footer>
-</div>
-
-
 <script>
-// marquee
-const items='New home on the Upper East Side * Now open * Free consultation * ';
-const _mq=document.getElementById('mq');if(_mq)_mq.innerHTML=('<span>'+items.repeat(3)+'</span>').repeat(2);
-// menu
-const nav=document.getElementById('nav');
-document.getElementById('burger').onclick=()=>nav.classList.toggle('open');
-nav.querySelectorAll('.menu a').forEach(a=>a.onclick=()=>nav.classList.remove('open'));
-// reveals
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.18});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.14});
 document.querySelectorAll('.rv').forEach(el=>io.observe(el));
-// parallax + sticky word
-const px=[...document.querySelectorAll('[data-parallax]')];
-const words=[['Elegance','1'],['Amenity','2'],['Nature','3']];
-const col=document.getElementById('collage'),cw=document.getElementById('cword');let cur=-1;
-function onScroll(){
- const vh=innerHeight;
- px.forEach(el=>{const r=el.parentElement.getBoundingClientRect();
-  if(r.bottom>0&&r.top<vh){const p=(r.top+r.height/2-vh/2)/vh;
-   el.style.transform='translateY('+(p*parseFloat(el.dataset.parallax)*vh)+'px)'}});
- if(!col)return;
- const r=col.getBoundingClientRect(),prog=Math.min(.999,Math.max(0,-r.top/(r.height-vh)));
- const idx=Math.floor(prog*3);
- if(idx!==cur){cur=idx;cw.style.opacity=0;setTimeout(()=>{cw.innerHTML=words[idx][0]+' <sup>'+words[idx][1]+'</sup>';cw.style.opacity=1},160)}
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
+ const port=document.querySelector('.portrait'),name=document.querySelector('.cover .name');
+ addEventListener('scroll',()=>{const y=scrollY;if(y<innerHeight){
+  port.style.transform=`translateX(-50%) translateY(${y*.14}px)`;
+  name.style.transform=`translateY(${y*.3}px)`;name.style.opacity=1-y/innerHeight*.75}},{passive:true});
 }
-addEventListener('scroll',()=>requestAnimationFrame(onScroll),{passive:true});onScroll();
-// halftone dither canvases (own code)
-document.querySelectorAll('canvas[data-dither]').forEach(cv=>{
- const img=new Image();img.src=cv.dataset.dither;
- img.onload=()=>{
-  const draw=()=>{
-   const w=cv.clientWidth,h=cv.clientHeight;if(!w)return;
-   cv.width=w;cv.height=h;const ctx=cv.getContext('2d');
-   const off=document.createElement('canvas');const cell=7;
-   off.width=Math.ceil(w/cell);off.height=Math.ceil(h/cell);
-   const o=off.getContext('2d');
-   const s=Math.max(off.width/img.width,off.height/img.height);
-   o.drawImage(img,(off.width-img.width*s)/2,(off.height-img.height*s)/2,img.width*s,img.height*s);
-   const d=o.getImageData(0,0,off.width,off.height).data;
-   ctx.fillStyle='#33513a';ctx.fillRect(0,0,w,h);
-   for(let y=0;y<off.height;y++)for(let x=0;x<off.width;x++){
-    const i=(y*off.width+x)*4,r=d[i],g=d[i+1],b=d[i+2];
-    const lum=(r*.3+g*.59+b*.11)/255;
-    ctx.fillStyle='rgb('+r+','+g+','+b+')';
-    ctx.beginPath();ctx.arc(x*cell+cell/2,y*cell+cell/2,Math.max(.6,lum*cell*.62),0,7);ctx.fill();
-   }
-  };
-  draw();addEventListener('resize',draw);
- };
-});
-/* ===== DD motion layer ===== */
-const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
-// loader (session-gated, failsafe)
-(function(){
- const L=document.getElementById('loader');
- const finish=()=>{L.classList.add('done');document.body.classList.add('loaded');setTimeout(()=>L.remove(),1000)};
- if(reduced){L.remove();document.body.classList.add('loaded');return}
- 
- let p=0;const bar=document.getElementById('loadBar'),pct=document.getElementById('loadPct');
- const t=setInterval(()=>{p=Math.min(100,p+Math.random()*16+6);bar.style.width=p+'%';pct.textContent=Math.floor(p);
-  if(p>=100){clearInterval(t);const b=document.getElementById('loadEnter');b.classList.add('ready');b.onclick=finish;setTimeout(finish,2600)}},110);
- setTimeout(()=>{if(document.body.contains(L))finish()},7000);
-})();
-// hero title letter stagger
-(function(){const h=document.querySelector('.hero h1');if(h.querySelector('em'))return;const txt=h.textContent;h.textContent='';
- [...txt].forEach((c,i)=>{const s=document.createElement('span');s.className='ch';s.textContent=c===' '?'\u00a0':c;
-  s.style.transitionDelay=(0.25+i*0.045)+'s';h.appendChild(s)});})();
-// Lenis quiet smooth scroll
-let lenis=null;
-if(false){lenis=null;
- const raf=t=>{lenis.raf(t);requestAnimationFrame(raf)};requestAnimationFrame(raf);
- document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{
-  const el=document.querySelector(a.getAttribute('href'));if(el){e.preventDefault();lenis.scrollTo(el,{offset:0,duration:1.4})}}));
-}
-// reveal variants
-document.querySelectorAll('.clip,.rv-l,.rv-r').forEach(el=>io.observe(el));
-// estimator (DD working tool, prices verified)
-const TREAT=[
- {n:'Liquid BBL',p:2800,note:'200 ml · signature contour',inna:true},
- {n:'Full Face Botox',p:850,note:'upper face $400 · lip flip $150'},
- {n:'Lip Filler',p:450,note:'$450–550 by syringe'},
- {n:'8-Point Lift',p:2200,note:'full-face balancing'},
- {n:'Morpheus8',p:350,note:'under-eye · full face $750'},
- {n:'XERF Skin Tightening',p:2000,note:'$2,000–2,500 by area'},
- {n:'IV Therapy',p:150,note:'$150–250 · NAD+ $250'},
- {n:'Head Spa',p:120,note:'$120–380 ritual'}];
-const LOCS=[
- {n:'Manhattan',a:'14 E 60th St, Suite 900',inna:'Inna here Sun · Tue · Thu'},
- {n:'Brooklyn',a:'1414 Sheepshead Bay Rd',inna:'Inna here Wed · Fri'},
- {n:'Staten Island',a:'3930 Richmond Ave',inna:'Inna here Mon'}];
-let selT=0,selL=0,shownPrice=2800;
-const money=v=>'$'+Math.round(v).toLocaleString('en-US');
-function buildPills(id,items,get,set){
- const box=document.getElementById(id);
- items.forEach((it,i)=>{const b=document.createElement('button');b.className='pill'+(i===get()?' on':'');
-  b.textContent=it.n;b.onclick=()=>{set(i);[...box.children].forEach((c,j)=>c.classList.toggle('on',j===i));renderEst()};
-  box.appendChild(b)});}
-function renderEst(){
- const t=TREAT[selT],l=LOCS[selL];
- document.getElementById('estName').textContent=t.n;
- document.getElementById('estMeta').innerHTML=t.note+'<br>'+l.a+'<br>'+(t.inna?l.inna:'Free consultation first');
- const from=shownPrice,to=t.p,t0=performance.now();
- (function tick(now){const k=Math.min(1,(now-t0)/600),e=1-Math.pow(1-k,3);
-  shownPrice=from+(to-from)*e;document.getElementById('estPrice').textContent=money(shownPrice);
-  if(k<1)requestAnimationFrame(tick)})(t0);
- document.getElementById('stickyTxt').textContent=t.n+' · '+l.n+' · '+money(to);
-}
-buildPills('estTreat',TREAT,()=>selT,i=>selT=i);
-buildPills('estLoc',LOCS,()=>selL,i=>selL=i);
-renderEst();
-// featured cards feed the estimator
-document.querySelectorAll('.card').forEach((c,i)=>c.addEventListener('mouseenter',()=>{
- const map=[0,1,4];if(selT!==map[i]){selT=map[i];
-  [...document.getElementById('estTreat').children].forEach((b,j)=>b.classList.toggle('on',j===selT));renderEst()}}));
-// sticky estimate bar after estimator, hides near footer
-const sticky=document.getElementById('stickyEst'),estSec=document.getElementById('estimator');
-new IntersectionObserver(es=>es.forEach(e=>{
- sticky.classList.toggle('show',e.boundingClientRect.top<0&&!e.isIntersecting)}),{threshold:0}).observe(estSec);
-// live open/closed (New York time, real hours)
-(function(){
- const H={manhattan:{0:[9,20],1:[9,20],2:[9,20],3:[9,20],4:[9,20],5:[9,20]},
-  brooklyn:{0:[10,20],2:[10,20],3:[10,20],4:[10,20],5:[10,20]},
-  staten:{1:[10,18],3:[10,18],5:[10,18]}};
- const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/New_York'}));
- const day=now.getDay(),hr=now.getHours()+now.getMinutes()/60;
- document.querySelectorAll('.status').forEach(el=>{
-  const h=H[el.dataset.hours][day],open=h&&hr>=h[0]&&hr<h[1];
-  el.classList.toggle('closed',!open);
-  el.innerHTML='<i></i>'+(open?'Open now · closes '+(h[1]>12?(h[1]-12)+' PM':h[1]+' AM'):'Closed now');});
-})();
-// scroll-driven motion: progress, hero exit, dither words, footer rise, marquee velocity
-const prog=document.getElementById('progress'),heroBg=document.querySelector('.hero .bg'),
- heroH=document.querySelector('.hero h1'),mq=document.querySelector('.marquee .track'),
- dWords=[...document.querySelectorAll('.dither .w')],dSec=document.querySelector('.dither'),
- giant=document.querySelector('footer .giant h2');
-let lastY=scrollY,mqBoost=1;
-function motion(){
- const vh=innerHeight,y=scrollY,doc=document.documentElement.scrollHeight-vh;
- prog.style.width=(doc>0?y/doc*100:0)+'%';
- if(y<vh){heroBg.style.transform='scale('+(1.12-y/vh*0.12)+') translateY('+(y*0.28)+'px)';
-  heroH.style.transform='translateY('+(y*0.35)+'px)';heroH.style.opacity=1-y/vh*0.9}
- const dr=dSec?dSec.getBoundingClientRect():null;
- if(dr&&dr.bottom>0&&dr.top<vh){const p=1-Math.min(1,Math.max(0,dr.top/vh));
-  dWords.forEach((w,i)=>{const dir=i%2?1:-1;
-   w.style.transform='translateX('+(dir*(1-p)*90)+'px)';w.style.opacity=0.25+p*0.75})}
- const gr=giant?giant.parentElement.getBoundingClientRect():null;
- if(gr&&gr.bottom>0&&gr.top<vh){const p=1-Math.min(1,Math.max(0,gr.top/vh));
-  giant.style.transform='translateY('+((1-p)*46)+'%)'}
- const vel=Math.min(3,Math.abs(y-lastY)/14);lastY=y;
- const nb=mqBoost+((1+vel)-mqBoost)*0.08;if(Math.abs(nb-mqBoost)>0.02){mqBoost=nb;if(mq)mq.style.animationDuration=(18/mqBoost)+'s'}
- requestAnimationFrame(motion);
-}
-if(!reduced)requestAnimationFrame(motion);
-// hero mouse parallax
-if(!reduced&&matchMedia('(pointer:fine)').matches){
- const hero=document.querySelector('.hero');
- hero.addEventListener('mousemove',e=>{
-  const x=(e.clientX/innerWidth-0.5),yy=(e.clientY/innerHeight-0.5);
-  heroH.style.translate=(x*-14)+'px '+(yy*-8)+'px';});
- // custom cursor + magnetic book
- const cur=document.getElementById('cursor');let cx=0,cy=0,tx=0,ty=0;
- addEventListener('mousemove',e=>{tx=e.clientX;ty=e.clientY});
- (function curLoop(){cx+=(tx-cx)*0.18;cy+=(ty-cy)*0.18;
-  cur.style.left=cx+'px';cur.style.top=cy+'px';requestAnimationFrame(curLoop)})();
- document.querySelectorAll('.card,.split .panel').forEach(el=>{
-  el.addEventListener('mouseenter',()=>{cur.classList.add('big');cur.textContent='Book'});
-  el.addEventListener('mouseleave',()=>{cur.classList.remove('big');cur.textContent=''})});
- const book=document.querySelector('.book');
- book.addEventListener('mousemove',e=>{const r=book.getBoundingClientRect();
-  book.style.transform='translate('+((e.clientX-r.left-r.width/2)*0.25)+'px,'+((e.clientY-r.top-r.height/2)*0.35)+'px)'});
- book.addEventListener('mouseleave',()=>book.style.transform='');
-}
-
-/* ===== Lumen sections (own code) ===== */
-(function(){
- const imgs=['bbl','inject','laser','mask','facial','headspa','device','portrait','inna','inna-white','inna-clinic','hero.webp'];
- const grid=document.getElementById('lGrid');
- imgs.forEach(n=>{const im=document.createElement('img');
-  im.src='assets/'+(n.includes('.')?n:n+'.jpg');im.alt='IC Med Spa treatment';im.loading='lazy';grid.appendChild(im)});
- const cells=[...grid.children];
- const seed=cells.map((_,i)=>({x:((i*37)%70-35),y:((i*53)%60-30),r:((i*29)%36-18),s:.55+((i*13)%40)/100}));
- const sec=document.getElementById('impressions'),year=document.getElementById('lYear');
- function scrub(){
-  const vh=innerHeight,r=sec.getBoundingClientRect();
-  const tp=Math.min(1,Math.max(0,-r.top/(sec.offsetHeight-vh)));window._sp=(window._sp||0)+(tp-(window._sp||0))*0.2;const p=window._sp;
-  const gr=grid.getBoundingClientRect(),cx=innerWidth/2,cy=innerHeight/2;
-  cells.forEach((c,i)=>{
-   const lp=Math.min(1,Math.max(0,p*1.35-i*0.028)),e=lp*lp*(3-2*lp),s=seed[i];
-   const cr=c.getBoundingClientRect();
-   const dx=(cx-(cr.left+cr.width/2))*(1-e),dy=(cy-(cr.top+cr.height/2))*(1-e);
-   c.style.transform='translate('+dx+'px,'+dy+'px) translateZ('+(-1600*(1-e))+'px) rotateX('+((dy>0?-1:1)*38*(1-e))+'deg) rotateY('+((dx>0?1:-1)*38*(1-e))+'deg) scale('+(0.4+0.6*e)+')';
-   c.style.opacity=Math.min(1,e*2)});
-  const ttl=sec.querySelector('.ttl');
-  ttl.style.transform='scale('+(1-p*0.12)+')';ttl.style.opacity=1-Math.max(0,p-0.55)*1.6;
-  const yr=year.getBoundingClientRect();
-  if(yr.bottom>0&&yr.top<vh){const q=1-Math.min(1,Math.max(0,yr.top/vh));
-   year.style.fontSize=(8+q*92)+'vmax';year.style.transform='translateY('+(q*20)+'%) scale('+(1+q*0.3)+')';year.style.opacity=q<0.8?.35+q*.8:Math.max(0,1-(q-0.8)*5)}
-  requestAnimationFrame(scrub);
- }
- if(!reduced)requestAnimationFrame(scrub);else cells.forEach(c=>c.style.opacity=1);
- // collection slider
- const COLL=[
-  {n:'Liquid BBL',p:'from $2,800',img:'assets/bbl.jpg'},
-  {n:'Injectables',p:'Botox full face $850',img:'assets/inject.jpg'},
-  {n:'Skin & Laser',p:'Morpheus8 from $350',img:'assets/laser.jpg'},
-  {n:'Signature Facial',p:'$130–200',img:'assets/facial.jpg'},
-  {n:'Head Spa Ritual',p:'$120–380',img:'assets/headspa.jpg'}];
- let ci=0;const cN=document.getElementById('collName'),cP=document.getElementById('collPrice'),cI=document.getElementById('collImg');
- const layer=document.getElementById('collLayer');let busy=false;
- function show(d){if(busy)return;busy=true;ci=(ci+d+COLL.length)%COLL.length;
-  layer.style.transform='translateY(-100%)';layer.style.opacity=0;
-  setTimeout(()=>{cN.textContent=COLL[ci].n;cP.textContent=COLL[ci].p;cI.src=COLL[ci].img;cI.alt=COLL[ci].n+' at IC Med Spa';
-   layer.style.transition='none';layer.style.transform='translateY(100%)';
-   requestAnimationFrame(()=>requestAnimationFrame(()=>{layer.style.transition='';layer.style.transform='translateY(0)';layer.style.opacity=1;setTimeout(()=>busy=false,1020)}))},1010)}
- document.getElementById('collPrev').onclick=()=>show(-1);
- let tx0=null;const collSec=document.getElementById('collection');
- collSec.addEventListener('touchstart',e=>tx0=e.touches[0].clientX,{passive:true});
- collSec.addEventListener('touchend',e=>{if(tx0===null)return;const dx=e.changedTouches[0].clientX-tx0;if(Math.abs(dx)>45)show(dx<0?1:-1);tx0=null},{passive:true});
- document.getElementById('collNext').onclick=()=>show(1);
- // reflection marquee
- const ITEMS=[
-  ['Liquid BBL','Signature contour','from $2,800','bbl'],['Full Face Botox','Injectables','$850','inject'],
-  ['Morpheus8','Skin tightening','from $350','device'],['Laser','Skin & laser','from $35','laser'],
-  ['Signature Facial','Skin ritual','$130–200','facial'],['Head Spa','Wellness ritual','$120–380','headspa'],
-  ['Manhattan','14 E 60th St, Suite 900','Sun–Fri 9–8','inna-clinic'],['Brooklyn','1414 Sheepshead Bay Rd','Tue–Fri + Sun 10–8','portrait'],
-  ['Staten Island','3930 Richmond Ave','Mon · Wed · Fri 10–6','inna-white'],['Inna Chornokan, RN','Founder & injector','Free consultation','inna']];
- const mq=document.getElementById('lMq');
- [...ITEMS,...ITEMS].forEach(([t,a,b,img])=>{const d=document.createElement('div');d.className='item';
-  d.innerHTML='<img src="assets/'+img+'.jpg" alt="'+t+'" loading="lazy"><h3>'+t+'</h3><p>'+a+'<br>'+b+'</p>';mq.appendChild(d)});
-})();
-</script>
-</body></html>
+</script></body></html>
