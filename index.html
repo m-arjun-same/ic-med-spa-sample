@@ -395,6 +395,17 @@ footer .giant h2{will-change:transform}
 }
 .rv,.rv-l,.rv-r,.clip{will-change:transform,opacity}
 @media(prefers-reduced-motion:reduce){.rv,.rv-l,.rv-r{transition:none}}
+@media(max-width:820px){
+ #stickyEst{display:none!important}
+ .l-hero{min-height:auto;padding-bottom:40px}
+ .l-hero .stage{display:block}
+ .l-hero .center{width:80vw;display:block;margin:36px auto 0}
+ .l-hero h1{font-size:11vw;margin-top:44px;transform:none!important;white-space:nowrap;position:relative;z-index:3}
+ .l-journey .side.a{position:static;width:100%;aspect-ratio:1.4;margin-top:40px}
+ .l-journey .wide{width:100%}
+ .l-coll .frame{width:84vw}
+ .l-impress .grid{grid-template-columns:repeat(3,1fr)}
+}
 </style></head>
 <body>
 <div id="loader"><div class="half l"></div><div class="half r"></div><svg class="clouds" viewBox="0 0 1440 320" preserveAspectRatio="none" fill="none" stroke="#8a8a8a" stroke-width="1.2"><path d="M-20 300 Q120 210 260 250 Q340 170 470 220 Q580 150 720 215 Q850 140 980 210 Q1110 150 1240 220 Q1360 180 1460 240"/><path d="M-20 320 Q160 250 320 285 Q480 225 640 280 Q820 220 980 282 Q1160 230 1460 290" opacity=".6"/><path d="M80 268 q40-34 84-12 q30-30 70-8 M980 240 q44-36 90-12 q32-30 72-8 M520 252 q40-32 82-10" opacity=".7"/></svg><div class="inner"><div class="script">IC Med Spa</div><div class="caps">Elegance<br>In Beauty</div><div class="bar2"><i id="loadBar"></i></div><div class="pct"><span id="loadPct">0</span>%</div><button class="enter" id="loadEnter">Visit Treatments</button></div></div>
