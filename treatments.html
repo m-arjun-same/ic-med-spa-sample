@@ -80,6 +80,10 @@ footer{text-align:center;padding:0 20px 54px;color:#777;font-size:13px;line-heig
 .leaf .face>*{width:200%;height:100%}
 .leaf .front>*{transform:translateX(-50%)}
 @media(max-width:700px){.leaf{width:100%;transform-origin:left center}.leaf .face>*{width:100%}.leaf .front>*{transform:none}}
+
+.head h1{animation:riseIn 1.1s cubic-bezier(.2,.7,.2,1)}
+@keyframes riseIn{from{opacity:0;transform:translateY(44px)}to{opacity:1;transform:none}}
+.sbook{will-change:transform}
 </style></head><body>
 <header><a href="index.html">← IC Med Spa</a><a class="book-btn" href="https://www.joinblvd.com/b/icmedspa/widget#/cart" target="_blank" rel="noopener">Book now</a></header>
 <h1>The Treatment <em>Books</em></h1>
