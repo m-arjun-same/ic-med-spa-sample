@@ -376,6 +376,25 @@ body.loaded .hero .row,body.loaded .hero .ues{opacity:1;transform:none}
 footer .giant h2{will-change:transform}
 @media(max-width:820px){.estimator h2,.faq h2{font-size:32px}.est-grid{grid-template-columns:1fr;gap:34px}.est-out .price2{font-size:48px}#stickyEst{left:16px;bottom:86px;font-size:12px;max-width:calc(100% - 32px)}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv,.rv-l,.rv-r{opacity:1;transform:none}.clip{clip-path:none}.mask>span{transform:none}#loader{display:none}}
+/* ===== mobile fit + motion pass ===== */
+.hero{overflow:clip}
+.marquee{overflow:clip}
+.est-out{max-width:100%;box-sizing:border-box}
+@media(max-width:820px){
+ #nav .menu{display:none}
+ .estimator{padding:70px 20px}
+ .est-out{padding:24px 20px}
+ .l-hero h1{font-size:12.5vw}
+ .l-journey h2{font-size:11vw}
+ .l-impress .ttl h2{font-size:13vw}
+ .l-coll h2{font-size:9vw}
+ .l-reflect h2{font-size:11vw}
+ .l-ghost .big{font-size:16vw}
+ #nav .menu a{font-size:12px}
+ .book{font-size:11px}
+}
+.rv,.rv-l,.rv-r,.clip{will-change:transform,opacity}
+@media(prefers-reduced-motion:reduce){.rv,.rv-l,.rv-r{transition:none}}
 </style></head>
 <body>
 <div id="loader"><div class="half l"></div><div class="half r"></div><svg class="clouds" viewBox="0 0 1440 320" preserveAspectRatio="none" fill="none" stroke="#8a8a8a" stroke-width="1.2"><path d="M-20 300 Q120 210 260 250 Q340 170 470 220 Q580 150 720 215 Q850 140 980 210 Q1110 150 1240 220 Q1360 180 1460 240"/><path d="M-20 320 Q160 250 320 285 Q480 225 640 280 Q820 220 980 282 Q1160 230 1460 290" opacity=".6"/><path d="M80 268 q40-34 84-12 q30-30 70-8 M980 240 q44-36 90-12 q32-30 72-8 M520 252 q40-32 82-10" opacity=".7"/></svg><div class="inner"><div class="script">IC Med Spa</div><div class="caps">Elegance<br>In Beauty</div><div class="bar2"><i id="loadBar"></i></div><div class="pct"><span id="loadPct">0</span>%</div><button class="enter" id="loadEnter">Visit Treatments</button></div></div>
@@ -421,7 +440,7 @@ footer .giant h2{will-change:transform}
    <p class="est-label">Location</p>
    <div class="pills" id="estLoc"></div>
   </div>
-  <div class="est-out rv-r">
+  <div class="est-out rv">
    <p class="t" id="estName">Liquid BBL</p>
    <p class="price2" id="estPrice">$2,800</p>
    <p class="meta" id="estMeta"></p>
@@ -739,6 +758,9 @@ if(!reduced&&matchMedia('(pointer:fine)').matches){
    layer.style.transition='none';layer.style.transform='translateY(100%)';
    requestAnimationFrame(()=>requestAnimationFrame(()=>{layer.style.transition='';layer.style.transform='translateY(0)';layer.style.opacity=1;setTimeout(()=>busy=false,1020)}))},1010)}
  document.getElementById('collPrev').onclick=()=>show(-1);
+ let tx0=null;const collSec=document.getElementById('collection');
+ collSec.addEventListener('touchstart',e=>tx0=e.touches[0].clientX,{passive:true});
+ collSec.addEventListener('touchend',e=>{if(tx0===null)return;const dx=e.changedTouches[0].clientX-tx0;if(Math.abs(dx)>45)show(dx<0?1:-1);tx0=null},{passive:true});
  document.getElementById('collNext').onclick=()=>show(1);
  // reflection marquee
  const ITEMS=[
