@@ -369,7 +369,6 @@ footer .giant h2{will-change:transform}
  <div class="giant"><canvas data-dither="assets/portrait.jpg"></canvas><h2>IC MED SPA</h2></div>
 </footer>
 
-<script src="lenis.min.js"></script>
 <script>
 // marquee
 const items='New home on the Upper East Side * Now open * Free consultation * ';
@@ -438,7 +437,7 @@ const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
   s.style.transitionDelay=(0.25+i*0.045)+'s';h.appendChild(s)});})();
 // Lenis quiet smooth scroll
 let lenis=null;
-if(!reduced&&window.Lenis){lenis=new Lenis({lerp:0.09,smoothWheel:true});
+if(false){lenis=null;
  const raf=t=>{lenis.raf(t);requestAnimationFrame(raf)};requestAnimationFrame(raf);
  document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{
   const el=document.querySelector(a.getAttribute('href'));if(el){e.preventDefault();lenis.scrollTo(el,{offset:0,duration:1.4})}}));
